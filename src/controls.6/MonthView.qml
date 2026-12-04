@@ -134,6 +134,8 @@ Pane
     property bool dragDropEnabled: true
     property bool showDayHeaders: true
     property bool dayCards: false
+    readonly property real minimumGridHeight: pathView.currentItem && pathView.currentItem.item
+                                              ? pathView.currentItem.item.minimumGridHeight : 0
     
     /**
      * @brief

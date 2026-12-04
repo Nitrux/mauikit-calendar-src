@@ -80,6 +80,12 @@ QQC2.Pane
 
     property int dayHeight: ((height - topPadding - bottomPadding - bgLoader.dayLabelsBar.height) / numberOfRows) - spacing
 
+    // Day number, two event rows, and the overflow action must remain fully usable.
+    readonly property real minimumGridHeight: (Maui.Style.rowHeight * 4 + Maui.Style.space.small * 3
+                                               + Maui.Style.space.tiny * 3 + spacing) * numberOfRows
+                                              + topPadding + bottomPadding
+                                              + (bgLoader ? bgLoader.dayLabelsBar.height : 0)
+
     readonly property bool isDark: CalendarUiUtils.darkMode
     //    readonly property int mode: MauiCalendar.CalendarApplication.Event
 

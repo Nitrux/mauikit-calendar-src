@@ -88,6 +88,7 @@ public:
     Q_INVOKABLE void unsubscribeUrl(const QString &url);
     Q_INVOKABLE QStringList collectionIds() const;
     Q_INVOKABLE bool addCollection(const QString &name);
+    Q_INVOKABLE bool updateCollection(qint64 collectionId, const QString &name, const QColor &color);
     Q_INVOKABLE bool removeCollection(qint64 collectionId);
     Q_INVOKABLE void syncCalDav(const QString &url, const QString &username = {}, const QString &password = {}, qint64 collectionId = -1);
     Q_INVOKABLE void syncAllCalDavAccounts();

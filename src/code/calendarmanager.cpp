@@ -1667,6 +1667,26 @@ bool CalendarManager::addCollection(const QString &name)
     return true;
 }
 
+bool CalendarManager::updateCollection(qint64 collectionId, const QString &name, const QColor &color)
+{
+    const auto trimmedName = name.trimmed();
+    if (collectionId < 0 || collectionId >= m_collectionNames.size() || trimmedName.isEmpty() || !color.isValid()) return false;
+    for (int index = 0; index < m_collectionNames.size(); ++index) {
+        if (index != collectionId && m_collectionNames.at(index).compare(trimmedName, Qt::CaseInsensitive) == 0) return false;
+    }
+
+    auto *item = m_collections->item(static_cast<int>(collectionId));
+    if (!item) return false;
+    m_collectionNames[static_cast<int>(collectionId)] = trimmedName;
+    m_collectionColors.insert(collectionId, color);
+    item->setText(trimmedName);
+    item->setData(color, Qt::UserRole + 2);
+    saveCollectionNames();
+    saveCollectionColors();
+    Q_EMIT calendarChanged();
+    return true;
+}
+
 bool CalendarManager::removeCollection(qint64 collectionId)
 {
     if (collectionId <= 0 || collectionId >= m_collectionNames.size() || subscriptionForCollection(collectionId).size() > 0 || isCollectionReadOnly(collectionId)) return false;
