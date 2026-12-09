@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-calendar\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-calendar-src/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-08-27 08:16-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
@@ -16,135 +16,599 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/calendarmanager.cpp:618
-#, kde-format
-msgid "Move occurrence(s)"
-msgstr "Mover ocorrência(s)"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3cad6d211c5c1690adf05367dd24f90e5c2e1b2b82d846ad667c1de7631c00d6",
+# "contextual:bacddc6fbd8d151e5bece061b3fafe208a90ac5bffd1f8a9555d40f281282f89"]]
+#: src/controls.6/labelutils.js:218
+msgctxt ""
+"%1 is the time, spaces included to allow use of 'empty' string when an event"
+" is allday and has no time"
+msgid " at %1 "
+msgstr "Às %1"
 
-#: src/code/calendarmanager.cpp:623
-#, kde-format
-msgid ""
-"Unable to add the exception item to the calendar. No change will be done."
-msgstr ""
-"Não foi possível adicionar o item de exceção ao calendário. Nenhuma mudança "
-"será feita."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["412345eabdc62f0b1e7afa07e0910874c8bbf566574e2ac40d09f1c96a90d086",
+# "contextual:cbe44dcde6c9cb9a90fc60724c8500b661bb1e086ea52157dcf7d37ee4bcacc1"]]
+#: src/code/calendarmanager.cpp:1634
+msgid "%1 (%2)"
+msgstr "CalDAV: %1 (%2)"
 
-#: src/code/calendarmanager.cpp:663
-#, kde-format
-msgid "Delete task and its sub-tasks"
-msgstr "Excluir tarefa e suas sub-tarefas"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["17f5c54a3ad25f5dc5e9b1b0d5ca7dd1d3cb05a0abc6d207f8302711ef779e24",
+# "contextual:dcc17b7ae025221f54f8281d7698c5baee1d472d55cfe234be163e5a75ad8194"]]
+#: src/controls.6/labelutils.js:240
+msgctxt "%1 is the priority level number"
+msgid "%1 (Highest priority)"
+msgstr "%1 (Maior prioridade)"
 
-#: src/code/calendarmanager.cpp:666
-#, kde-format
-msgid "Delete task and make sub-tasks independent"
-msgstr "Excluir tarefa e tornar as sub-tarefas independentes"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e77e0713b161e4315f4a3129624ab66ad13f91d51629806c288a5d3c877c14da",
+# "contextual:e7a43c9e9ed28755c8915eac43a5122cd8d4c72ebea021c1fafc05431699bba5"]]
+#: src/controls.6/labelutils.js:248
+msgctxt "%1 is the priority level number"
+msgid "%1 (Lowest priority)"
+msgstr "%1 (Menor prioridade)"
 
-#: src/code/incidencewrapper.cpp:134
-#: src/code/models/incidenceoccurrencemodel.cpp:410
-#: src/code/models/todosortfilterproxymodel.cpp:134
-#, kde-format
-msgid "Task"
-msgstr "Tarefa"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d7b7a83031e96eae454bcfcd0c7de2d47fc977ad339260e20d777bc14231fde9",
+# "contextual:b8ab3c69aa249e517ec2dca6ad832427adbfffed9c3455913ddb0c3444e977a9"]]
+#: src/controls.6/labelutils.js:244
+msgctxt "%1 is the priority level number"
+msgid "%1 (Medium priority)"
+msgstr "%1 (Prioridade média)"
 
-#: src/code/lib/colorproxymodel.cpp:82
-#, kde-format
-msgctxt "@item this is the default calendar"
-msgid "%1 (Offline)"
-msgstr "%1 (desconectado)"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e9af66a7522035af8c3aebf6e410851feac45dd954b73c9be362ac013eb0a3f",
+# "contextual:0a671f28e5576c92fc2ac7d0c09d87d3767d8e763656df8c76117d41d9ab6d39"]]
+#: src/controls.6/labelutils.js:242
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-high priority)"
+msgstr "%1 (Prioridade média-alta)"
 
-#: src/code/lib/colorproxymodel.cpp:85
-#, kde-format
-msgctxt "@item this is the default calendar"
-msgid "%1 (Default)"
-msgstr "%1 (padrão)"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["643560aa400b196b06069a731c5405f2932d886f162a8ddfe50d666a1334a65c",
+# "contextual:eb2ba7e3340b0b35bd9042f30905b8cb16a4d873081cd7ea98da797e55d9a4c9"]]
+#: src/controls.6/labelutils.js:246
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-low priority)"
+msgstr "%1 (Prioridade média-baixa)"
 
-#: src/code/models/todosortfilterproxymodel.cpp:146
-#, kde-format
-msgctxt "List separator"
-msgid ", "
-msgstr ", "
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["17e63f4e93278f5a68994d381e6602b50c7e2e4cac584ab0afb22f1476c69af8",
+# "contextual:65fc09636d9338f4e00f07fe05742da69802a737479566c92ed27c73276e5a19"]]
+#: src/controls.6/labelutils.js:47
+msgid "%1 after start of event"
+msgstr "%1 após o início do evento"
 
-#: src/code/models/todosortfilterproxymodel.cpp:164
-#, kde-format
-msgid "No set date"
-msgstr "Sem data definida"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a0dc003ce44df8c5561f0beb0404e72f2d2faec8893bcd18a66303b75ec71ef2",
+# "contextual:1ee65d76b06886a5a6c67c9cca608f04d7ef73e1b3f61f9d34258aa79acbf5fe"]]
+#: src/controls.6/labelutils.js:45
+msgid "%1 before start of event"
+msgstr "%1 antes do início do evento"
 
-#: src/code/models/todosortfilterproxymodel.cpp:168
-#, kde-format
-msgid "Overdue"
-msgstr "Atrasado"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6424750f2c1e5f1ce4a37a9a61481f18c17c318b165c329fab83ee311ce49c46",
+# "contextual:4e7239dd06bfde0912e25fccd9d94085ff1f7a519bf7190fd7c8b79cefaa513b"]]
+#: src/controls.6/labelutils.js:33
+msgctxt "%1 is 2 or more"
+msgid "%1 days"
+msgstr "%1 dias"
 
-#: src/code/models/todosortfilterproxymodel.cpp:174
-#: src/controls.6/DayGridView.qml:181
-#, kde-format
-msgid "Today"
-msgstr "Hoje"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cf45846fdfd9d2baaa87db659ebfbae3be1b4d3c634aaf5742477fd8562330cb",
+# "contextual:73b35bf2a602ede1851f95c6b0a5d86d794f9e6b229c4e8c007a4db86bc024ea"]]
+#: src/controls.6/labelutils.js:37
+msgctxt "%1 is 2 or mores"
+msgid "%1 hours"
+msgstr "%1 horas"
 
-#: src/code/models/todosortfilterproxymodel.cpp:197
-#, kde-format
-msgctxt "Please retain space"
-msgid " at %1"
-msgstr " em %1"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8c69a78449653e28f72e915419be90c24468d14f302455826acb8a256a1723f0",
+# "contextual:27d496428c16b5e0a521c5f0f2ee073224fe2ff2175f661c99629e1c4be76430"]]
+#: src/controls.6/labelutils.js:41
+msgid "%1 minutes"
+msgstr "%1 minutos"
 
-#: src/code/models/todosortfilterproxymodel.cpp:198
-#, kde-format
-msgctxt "Please retain parenthesis and space"
-msgid " (overdue)"
-msgstr " (atrasado)"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dbdb7572309806a991c269e9ef163cfbf29e8503c34add2cd9a37da5197d65c5",
+# "contextual:6a3d231a56e76fcbe0c8de8d23ae5792032fb9a87e218ddbe6f52dd27bbd3e44"]]
+#: src/controls.6/labelutils.js:232
+msgid "(overdue)"
+msgstr "(overdue)"
 
-#: src/controls.6/DatePicker.qml:110 src/controls.6/TimePicker.qml:99
-#, kde-format
-msgid "Done"
-msgstr "Concluído"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9d3554d4f5e07c0e85df23f438aa597f5f6010cc148375eb1c3eba748356ed33",
+# "contextual:215ab0141fc3efa8c9eb962e15dac6e9333774b306cd53e311107856196451ec"]]
+#: src/controls.6/DayGridView.qml:395
+msgid "+%1 more"
+msgstr "+%1 mais"
 
-#: src/controls.6/EventPage.qml:59
-#, kde-format
-msgid "Info"
-msgstr "Informações"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f2beffdd5114716b7800ee93e66b6479d9e35b5b19a94c2642a6af783bbce2ac",
+# "contextual:fcf3789f1a1769667b569b26d411897523159bd3571bdea9249e1fc8ef5a1077"]]
+#: src/controls.6/labelutils.js:35
+msgid "1 day"
+msgstr "1 dia"
 
-#: src/controls.6/EventPage.qml:63
-#, kde-format
-msgid "Description"
-msgstr "Descrição"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e93c7711c405c7eb24401dd7bf1456d51b494f780e16b6d4919ef9e2b9e1a7b",
+# "contextual:4dcbfc8b3a9bd4bf39ea93121a70271cb514cb708e2ace6b8186278a30d8b869"]]
+#: src/controls.6/labelutils.js:39
+msgid "1 hour"
+msgstr "1 hora"
 
-#: src/controls.6/EventPage.qml:79
-#, kde-format
-msgid "Calendar"
-msgstr "Calendário"
-
-#: src/controls.6/EventPage.qml:117
-#, kde-format
-msgid "Time"
-msgstr "Hora"
-
-#: src/controls.6/EventPage.qml:121
-#, kde-format
+#: src/controls.6/EventPage.qml:105
 msgid "All day"
 msgstr "O dia inteiro"
 
-#: src/controls.6/EventPage.qml:141
-#, kde-format
-msgid "Start"
-msgstr "Iniciar"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b803f24d52edd7bc295adf4b9d7d325d49ecedc5268041416d1d31821168ffa5",
+# "contextual:27fd00a68ffda9313404d4e8b6db3c6f4de9426b80dcf5ea4785fc6e8d9b7b21"]]
+#: src/code/models/timezonelistmodel.cpp:42
+msgid "Auto"
+msgstr "Automático"
 
-#: src/controls.6/EventPage.qml:178
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["39340ca6b30c00efc22706ff315c2851e4f2c83a6bdf41d813074e09675a3b25",
+# "contextual:8d44cd7adaa0e33e0dd33380b80e559cb83abab45c2333c0d917c398d5293335"]]
+#: src/code/calendarmanager.cpp:1362
+msgid "CalDAV:"
+msgstr "CalDAV:"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3e34eac5a92f16fe6e40cf113244284b7c9c8270244b0dafc607b0b33e8cc328",
+# "contextual:9d8bd1c047cb15e852aa00da38ce6c64e5dd8c8ba594096162ce1dabc91700b6"]]
+#: src/code/calendarmanager.cpp:1596
+msgid "CalDAV: %1"
+msgstr "CalDAV: %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["412345eabdc62f0b1e7afa07e0910874c8bbf566574e2ac40d09f1c96a90d086",
+# "contextual:848f8081b2feddc97cbcfdace871e538ab4b7dcf8844136c383b4411da674eca"]]
+#: src/code/calendarmanager.cpp:1598
+msgid "CalDAV: %1 (%2)"
+msgstr "CalDAV: %1 (%2)"
+
+#: src/controls.6/EventPage.qml:75
+msgid "Calendar"
+msgstr "Calendário"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52e2b5a37d213ddbaab0129587755a2098adad5fcaa09ee6921e0006b44d686d",
+# "contextual:8dcd8f672e4ab27122d54c15edcea28f300c29557e8b5dc51e302b41b04eaea5"]]
+#: src/controls.6/labelutils.js:139
+msgid "Complex recurrence rule"
+msgstr "Regra de recorrência complexa"
+
+#: src/controls.6/DatePicker.qml:110 src/controls.6/TimePicker.qml:73
+msgid "Done"
+msgstr "Concluído"
+
+#: src/controls.6/EventPage.qml:157
 msgid "End"
 msgstr "Fim"
 
-#: src/controls.6/EventPage.qml:210
-#, kde-format
-msgid "TimeZone"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3c6a802b128177f21c0ffcbb3724050a41c06ecd84f9df24b77a7a3e7089e92b",
+# "contextual:2948ffbca948557ae83879557232af8410f187653b5e087f4e48f9184c909cb5"]]
+#: src/controls.6/labelutils.js:154
+msgid "Ends after %1 occurrences"
+msgstr "Acaba após %1 ocorrências"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4bbad590911855cd21aa034268d09169b3cc9bfd09cea9eba6a86f050553d532",
+# "contextual:29cd7bb72221d90e0dcf16a9ac53b6be799ba5348c137ccf3f4d7a0efdaf6984"]]
+#: src/controls.6/labelutils.js:152
+msgid "Ends on %1"
+msgstr "Acaba em %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["435f93938d0d1b655bbfd8e39b949f696af138e5c9ed7a86bfd89aa3eb0bbe37",
+# "contextual:3b3035178c88f01f92494d0ce68cfbea3b1e605b6aab7c874d1bebd9007c4f64"]]
+#: src/controls.6/EventPage.qml:62
+msgid "Event title"
+msgstr "Título do evento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c380ad509fa22f1a3747a5390157a9e1ba275d52bad3ee182b0422b13413626a",
+# "contextual:d045fbcb60df1f369e858664c5555b2243a8f622a498ea2737f559c7e5b0e735"]]
+#: src/controls.6/EventPage.qml:63
+msgid "Event title cannot be empty."
+msgstr "O título do evento não pode estar vazio."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["041d3c29c8f1d73993e879dc1e8bada034f330d5844f2ef1b6192f67bf4cd9cc",
+# "contextual:9ee4050a9b14fb035ad44ca4b96f5c6721a89e81efb8e3092a1412d680cd4e2f"],
+# ["96f9db018d409dcf1d884a304980a8d3e3b2fa8f12975615dd1a22f9337bf4be",
+# "contextual:4d85aa0affa264401c9187abcdb3dbafe76a4078e03cd58019fc11cc1d59a4cd"]]
+#: src/controls.6/labelutils.js:115
+msgid "Every day"
+msgid_plural "Every %1 days"
+msgstr[0] "Todos os dias"
+msgstr[1] "A cada %1 dias"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["00ed345f6473b64393786b14878ec3a2391401caa9343cb65dd0c58fbf62e990",
+# "contextual:efaa73920f857121838dc49716e82765d960d89576ae1892bd4eef36e1032c3d"],
+# ["261e5f4bb20262df31c1f5459fdc138f04d1b61312236f8c006eb66ae343d38a",
+# "contextual:82b48c09cf8683d7279d6066d0dbeb6adc6618bdca9f2179d9555f82de131d87"]]
+#: src/controls.6/labelutils.js:112
+msgid "Every hour"
+msgid_plural "Every %1 hours"
+msgstr[0] "Todas as horas"
+msgstr[1] "A cada %1 horas"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c3e1262ba25d318427aec1e3ef9e531f642b39087645caceeb340ee71e3e2c78",
+# "contextual:7637630a6c7acced664af73a890e9b9bb54812c8cd4c2efae62f5b392320f7c1"],
+# ["fd4238d853c2da07328bf3eb78146ff8c5e3bb02275cde270a5709dff239d100",
+# "contextual:ca2fbece529ceb7b94a9882d4ec2673c497f8abb366f7b4c4561faae01bd6eec"]]
+#: src/controls.6/labelutils.js:109
+msgid "Every minute"
+msgid_plural "Every %1 minutes"
+msgstr[0] "A cada minuto"
+msgstr[1] "A cada %1 minutos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["232662b65523b527814625aab7b6cde48dfc94fba67256e98b19ab0517d60654",
+# "contextual:f6732a8e6a84a19751e1601eb4a25bef67e6b0c4ae29bdf0dc8ec67e9a572246"],
+# ["400c4e2521d8384c0b65e056dbc7aae5b8eb56c78dd01661a62c9db390bd0964",
+# "contextual:16ae6db71aa5a59d0d90281c571fc51cbfb519f6aa1f21e782100e1675579381"]]
+#: src/controls.6/labelutils.js:121 src/controls.6/labelutils.js:125
+msgid "Every month on the %2"
+msgid_plural "Every %1 months on the %2"
+msgstr[0] "Todo mês no dia %2"
+msgstr[1] "A cada %1 meses no dia %2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bae94c6ab10de3df9d13cdd60b423d876655b19234cd315247dc741ab068ec8d",
+# "contextual:d52cc0ffae6b9bef01914ca9541a9b4a7c82897040a5af30d283e6641d049ab4"],
+# ["ed03b8672ac90a428cf99b7ee76ab5b7e3d3c1c2f4ac71bd66b2c685b6c53000",
+# "contextual:32807337208eb0b8e41cc968a5843bd307cc92758622a3d35c3f818e289adf5d"]]
+#: src/controls.6/labelutils.js:54
+msgid "Every week"
+msgid_plural "Every %1 weeks"
+msgstr[0] "Toda semana"
+msgstr[1] "A cada %1 semanas"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bae94c6ab10de3df9d13cdd60b423d876655b19234cd315247dc741ab068ec8d",
+# "contextual:f935ca124680e965bb2aa8ab1b1981d685d88ae95bd86d3aeb1cb8ca24dee741"],
+# ["ed03b8672ac90a428cf99b7ee76ab5b7e3d3c1c2f4ac71bd66b2c685b6c53000",
+# "contextual:f601b65f403e5e94fd8d1919b2e9c553b9cbc4b6a0c1ef9274976a53fa0f1c71"]]
+#: src/controls.6/labelutils.js:57
+msgid "Every week on"
+msgid_plural "Every %1 weeks on"
+msgstr[0] "Toda semana"
+msgstr[1] "A cada %1 semanas"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["93cbd9b4fe52cedceec7d2c85da2dc856b92d4d2d1f544b8de48bdf4f90ae630",
+# "contextual:5490979bf2af32699d1b769017094df094f847c380d8284bfd22c0082bac5ac7"],
+# ["e11cdcd005c6bec2d9535ea8353b1b7b36a7d13c27768a466509d48f3092a0e5",
+# "contextual:2e7eb08ad8a942df1e7c4a36a9919971b69a6295d7714e4b834106e1f818a0c1"]]
+#: src/controls.6/labelutils.js:133
+msgid "Every year on the %2 day of the year"
+msgid_plural "Every %1 years on the %2 day of the year"
+msgstr[0] "Toda ano no dia %2 do ano"
+msgstr[1] "A cada %1 anos no dia %2 do ano"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85cedc4e1d3442c501eed2f01675df941d58c0b91453c81c8e50b862e3b3f1f3",
+# "contextual:c9008668829a61b02ec48e8086d5e9890c2e0aa46e40fc7d626d6213d82be588"],
+# ["df28a330a6f664e37d2f7ea5d4a64fe836b06a928c551341195a09ea3e942599",
+# "contextual:d689b4a86d5f3b0a5dc4fd8a37eec9b4731badd138bb761c89868c8e31c31600"]]
+#: src/controls.6/labelutils.js:90 src/controls.6/labelutils.js:129
+msgid "Every year on the %2 of %3"
+msgid_plural "Every %1 years on the %2 of %3"
+msgstr[0] "Toda ano no %2 de %3"
+msgstr[1] "A cada %1 anos, no dia %2 do mês %3"
+
+#: src/controls.6/EventPage.qml:53
+msgid "Info"
+msgstr "Informações"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["12fcd0c7b77c94f2e67f09cb0dd69fe89b632b2d72dfb7d6a19528d907ce7b03",
+# "contextual:a209062caa912a91944eb09e34834427233978111e498afdf68c7eb25b0ed9cf"]]
+#: src/controls.6/labelutils.js:106
+msgid "Never"
+msgstr "Nunca"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["15a7aeb2dae5356b1a55f60c5a62df23c368b7045d6d4b28fc33bf4ab67141d6",
+# "contextual:4db9c23489dee7a2af94f7a29163b901dcaceb568f41694c57a5961e01b2178e"]]
+#: src/controls.6/labelutils.js:150
+msgid "Never ends"
+msgstr "Nunca termina"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ebc72ccf8a2c7043a0c1406967f8771d9597f877ca10292826ed451862690b81",
+# "contextual:70d0f2e0125274d829bf1561881f729e1d09171324674ff6661b53ee8bf0b2d3"]]
+#: src/controls.6/labelutils.js:250
+msgid "No set priority level"
+msgstr "Não há nível de prioridade definido"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fd66aebf2ae532d2b397322b2a334ea5d1137cc41ad1a66c09a91c94920cc0ec",
+# "contextual:fd0eb027379787b61aba26dfb6fc801d3800a97963345113b32e5b337ac3f147"]]
+#: src/code/calendarmanager.cpp:1190
+msgid "OAuth authorization returned an invalid state."
+msgstr "Autorização OAuth retornou um estado inválido."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3905e4d0dfaffb699d3e45ecb2b1a9ecfc363acddeaa228e957ca5972d681366",
+# "contextual:c27a5a7afae0877f5ccf6adaf2dd0d6c4a6370d43c220d90d10c4b61808a629b"]]
+#: src/code/calendarmanager.cpp:1218
+msgid "OAuth token exchange failed: %1"
+msgstr "Troca de token OAuth falhou: %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e4d649a3ffad5242420b48065bb95707b45244b4d56095c1ff5bd127837dac48",
+# "contextual:45c02fbba7be7de81f1eb09d2329d4d5518d784de7f43ff6023780af474ae241"]]
+#: src/controls.6/labelutils.js:49
+msgid "On event start"
+msgstr "No início do evento"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["62465da9230da4a183277a5868268dc5e598980aac8c642eb05fd5c9c813e0b3",
+# "contextual:af3048124500dc755c587d94ca8eff16d23862e50662b702d5d797a02fb37d4e"]]
+#: src/code/calendarmanager.cpp:479 src/code/calendarmanager.cpp:480
+#: src/code/calendarmanager.cpp:593 src/code/collectioncomboboxmodel.cpp:11
+msgid "Personal"
+msgstr "Compartilhado"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["62465da9230da4a183277a5868268dc5e598980aac8c642eb05fd5c9c813e0b3",
+# "contextual:51a3d25d9fbb251acfb22300c10312cf5300cca91edc804b38d2f7e1dbe2d162"]]
+#: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:13
+msgid "Shared"
+msgstr "Compartilhado"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0c2a8f330ec0262d4a598d36f45706b55e75a61fb82075d592b7bb93d4cbe0d2",
+# "contextual:0ca75de508c38c107f4b2b6ba656970e3ef8ee5cb13c0322aecea793faaeb386"]]
+#: src/code/calendarmanager.cpp:687
+msgid "Snooze 5 minutes"
+msgstr "Adiar por 5 minutos"
+
+#: src/controls.6/EventPage.qml:125
+msgid "Start"
+msgstr "Iniciar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8c209acc49265b48c7b1da8a4efb290179b0df672131d566f5a8e608895a9ca9",
+# "contextual:b3bbedc203f055f9605f91fd11c8bb00e8ccf88ab91699e11bdb429826185602"]]
+#: src/code/calendarmanager.cpp:1631
+msgid "Subscription: %1"
+msgstr "Assinatura: %1"
+
+#: src/code/incidencewrapper.cpp:124
+#: src/code/models/incidenceoccurrencemodel.cpp:261
+msgid "Task"
+msgstr "Tarefa"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["740349c7938b3d8f71c9e745b584743f03378b24ebe4c371358a04aaebec1c9e",
+# "contextual:799d1bdd4b1491afe01c8ddc72a07873098d21a0bf539a115ecf0791daed84b8"]]
+#: src/code/calendarmanager.cpp:856
+msgid "The CalDAV server did not provide editable permissions."
+msgstr "O servidor CalDAV não forneceu permissões editáveis."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2021befbba2f36a2749a4dd06bbcc91903e9a50ec29b736020c0ba66e23f5a83",
+# "contextual:5e48d3f6cc68b16d26b7443d8a9de84f7efc21a4b0b42625f73a903d48e6e67f"]]
+#: src/code/calendarmanager.cpp:901
+msgid "The CalDAV server rejected the permission changes."
+msgstr "O servidor CalDAV rejeitou as alterações de permissões."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c4507bf2f5d5bf64b0959487c3120a6f5b53ced537ab0e78e619946b391b02df",
+# "contextual:30745cfc251e13bb6c86a80656f5f3a66cbe78c8f33096b331d7cce658a82dbe"]]
+#: src/code/calendarmanager.cpp:840
+msgid "The calendar does not have a CalDAV account."
+msgstr "O calendário não possui uma conta CalDAV."
+
+#: src/controls.6/EventPage.qml:101
+msgid "Time"
+msgstr "Hora"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e87f8d91b2b2724b7a6996ee5afa56b17a38d6635e01cb6ccd838cfcae9db285",
+# "contextual:c83159f602c278296917fa600c0fc7f512a2205575c7b9360303daa8d0805baa"]]
+#: src/controls.6/EventPage.qml:188
+msgid "Time zone"
 msgstr "Fuso horário"
 
-#: src/controls.6/TimePicker.qml:81
-#, kde-format
-msgid "AM"
-msgstr "AM"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3f56a92979fb1b964b68ebf782e9d4febf41a5497f58b67591bc428f4d9130e2",
+# "contextual:8c74f4a91a35416823b0ada2e1e8713055f1322cb170aab8fa6d34848fdac0bb"]]
+#: src/controls.6/labelutils.js:223
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Today%1"
+msgstr "Hoje%1"
 
-#: src/controls.6/TimePicker.qml:88
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["593c189288cbda0dfb84d98ac806dad8e76d886924fb1ef878c13706e4a91a5b",
+# "contextual:f9ce304c8f3894ef2fe4e355b962295f5e016ef9c9c98f9299f1df9bdc43836b"]]
+#: src/controls.6/labelutils.js:222
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Today%1(overdue)"
+msgstr "Hoje%1(vencido)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["61820ad922ac6f5e2f0ec0ca3070f76847f2347b93e6e0c288ab79bfb989cf7c",
+# "contextual:0aea0a998b42d018a801029d6f36618950deb28bd5c6a05bbd3e39e03904b1db"]]
+#: src/controls.6/labelutils.js:225
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Tomorrow%1"
+msgstr "Amanhã%1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f08f3414e973f2a6d9ea825f8e592f5b5c97175369010c2d419abbf5e44d2e59",
+# "contextual:95b16cbc54f3781d0d59eee5daeb05372a107d7cd92d52a77b4cb7e2bb847bfa"]]
+#: src/controls.6/labelutils.js:142
+msgid "Unknown"
+msgstr "Desconhecido"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a25fd08cc38ade0730e6c9ea1dab36c94955ca2dfaa9f4ff6e6dfd3886b2e290",
+# "contextual:5d8559e50c828cfac4d923c29076fca7c5f7615cc5ece2d2999a8d725c30cc97"]]
+#: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:12
+msgid "Work"
+msgstr "Trabalho"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["358ce4a9932842f97cee6173f8ee0eec77791be7f46e38ad2fd1d1e1ae8fdb24",
+# "contextual:75535ae8f3871653a70b9ccb0497054a88cba9bebe13c983a146e887dbfea09e"]]
+#: src/controls.6/labelutils.js:229
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Yesterday"
+msgstr "Ontem"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fae9630901cd898904bb4dd39c0ec2c5043d09f77bec90ba247d5e51af5e8a86",
+# "contextual:00c991b29994560137cf28074f305d5af827b43819111d0d8f29b45d507ca226"]]
+#: src/controls.6/labelutils.js:228
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Yesterday%1(overdue)"
+msgstr "Ontem%1(vencido)"
+
 #, kde-format
-msgid "PM"
-msgstr "PM"
+#~ msgid "Move occurrence(s)"
+#~ msgstr "Mover ocorrência(s)"
+
+#, kde-format
+#~ msgid ""
+#~ "Unable to add the exception item to the calendar. No change will be done."
+#~ msgstr ""
+#~ "Não foi possível adicionar o item de exceção ao calendário. Nenhuma mudança "
+#~ "será feita."
+
+#, kde-format
+#~ msgid "Delete task and its sub-tasks"
+#~ msgstr "Excluir tarefa e suas sub-tarefas"
+
+#, kde-format
+#~ msgid "Delete task and make sub-tasks independent"
+#~ msgstr "Excluir tarefa e tornar as sub-tarefas independentes"
+
+#, kde-format
+#~ msgctxt "@item this is the default calendar"
+#~ msgid "%1 (Offline)"
+#~ msgstr "%1 (desconectado)"
+
+#, kde-format
+#~ msgctxt "@item this is the default calendar"
+#~ msgid "%1 (Default)"
+#~ msgstr "%1 (padrão)"
+
+#, kde-format
+#~ msgctxt "List separator"
+#~ msgid ", "
+#~ msgstr ", "
+
+#, kde-format
+#~ msgid "No set date"
+#~ msgstr "Sem data definida"
+
+#, kde-format
+#~ msgid "Overdue"
+#~ msgstr "Atrasado"
+
+#, kde-format
+#~ msgid "Today"
+#~ msgstr "Hoje"
+
+#, kde-format
+#~ msgctxt "Please retain space"
+#~ msgid " at %1"
+#~ msgstr " em %1"
+
+#, kde-format
+#~ msgctxt "Please retain parenthesis and space"
+#~ msgid " (overdue)"
+#~ msgstr " (atrasado)"
+
+#, kde-format
+#~ msgid "Description"
+#~ msgstr "Descrição"
+
+#, kde-format
+#~ msgid "TimeZone"
+#~ msgstr "Fuso horário"
+
+#, kde-format
+#~ msgid "AM"
+#~ msgstr "AM"
+
+#, kde-format
+#~ msgid "PM"
+#~ msgstr "PM"

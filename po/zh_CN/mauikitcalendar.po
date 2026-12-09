@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-calendar-src/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2024-04-22 16:06\n"
 "Last-Translator: \n"
@@ -11,137 +12,540 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/mauikit-calendar/mauikitcalendar.pot\n"
 "X-Crowdin-File-ID: 56958\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/calendarmanager.cpp:618
-#, kde-format
-msgid "Move occurrence(s)"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["75b04a04533e96ee295f8d46511394b3344a57adc99d6592c8ebb021522c84c9",
+# "contextual:e2af89bfa9ed83c24d2c3159501f2f02352ba3390090b0a86149f5de0e24ba92"]]
+#: src/controls.6/labelutils.js:218
+msgctxt ""
+"%1 is the time, spaces included to allow use of 'empty' string when an event"
+" is allday and has no time"
+msgid " at %1 "
+msgstr "在 %1 时间"
 
-#: src/code/calendarmanager.cpp:623
-#, kde-format
-msgid ""
-"Unable to add the exception item to the calendar. No change will be done."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["412345eabdc62f0b1e7afa07e0910874c8bbf566574e2ac40d09f1c96a90d086",
+# "contextual:dcfb5246c4cc08053567da74380517d118a596818c39bf3c950a80384c322f5d"]]
+#: src/code/calendarmanager.cpp:1634
+msgid "%1 (%2)"
+msgstr "CalDAV: %1 (%2)"
 
-#: src/code/calendarmanager.cpp:663
-#, kde-format
-msgid "Delete task and its sub-tasks"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2b20d54ac4e6f2003ceac57160c060986c96c9d432b1c82e7903bee7c18ef54f",
+# "contextual:c57e6966d8ea180bd6198547babf5b12eb27b68cb650ba8e155f6d56a45016e9"]]
+#: src/controls.6/labelutils.js:240
+msgctxt "%1 is the priority level number"
+msgid "%1 (Highest priority)"
+msgstr "%1是最高优先级"
 
-#: src/code/calendarmanager.cpp:666
-#, kde-format
-msgid "Delete task and make sub-tasks independent"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2770dd04d372f10754c41755a5593714296230bb8e4263575a3f9569e5bfde8c",
+# "contextual:104ce0bb01af6667b080c844398a3ba0a6bc0bf9aa05543e470e58b3097bfc46"]]
+#: src/controls.6/labelutils.js:248
+msgctxt "%1 is the priority level number"
+msgid "%1 (Lowest priority)"
+msgstr "“%1是最低优先级”"
 
-#: src/code/incidencewrapper.cpp:134
-#: src/code/models/incidenceoccurrencemodel.cpp:410
-#: src/code/models/todosortfilterproxymodel.cpp:134
-#, kde-format
-msgid "Task"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["58e6e822269d99aa1779d839ed9fed8904a3b9368cdbf514426b6a6ee24656b7",
+# "contextual:d2c4ca11d2997946f7b688e022d8f5918097261b91bb5f1115f3371c2c7abf0a"]]
+#: src/controls.6/labelutils.js:244
+msgctxt "%1 is the priority level number"
+msgid "%1 (Medium priority)"
+msgstr "“%1”表示中等优先级"
 
-#: src/code/lib/colorproxymodel.cpp:82
-#, kde-format
-msgctxt "@item this is the default calendar"
-msgid "%1 (Offline)"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f6655f8ca3b808eb8792bfda43649683714f850529d39351cc5b820fd4206e78",
+# "contextual:592dae38f351ff55e26a0ed705f8322ba2765ad21a977fe31e1913d6eafec5a0"]]
+#: src/controls.6/labelutils.js:242
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-high priority)"
+msgstr "%1（中高优先级）"
 
-#: src/code/lib/colorproxymodel.cpp:85
-#, kde-format
-msgctxt "@item this is the default calendar"
-msgid "%1 (Default)"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff098389d8f4bd02b89ebfaf868ebc2f5343e4c12b7bfbb5e051e39d7991a23a",
+# "contextual:5c0c8585f84bd93336de05a6d5582683c5da26daae2e7e0028875a310b1d8550"]]
+#: src/controls.6/labelutils.js:246
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-low priority)"
+msgstr "%1是优先级编号"
 
-#: src/code/models/todosortfilterproxymodel.cpp:146
-#, kde-format
-msgctxt "List separator"
-msgid ", "
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d27e82cf31f98a85a9f58fed1757251540b25de04953d05d41f51af11c432705",
+# "contextual:411a4c3fb5d6f0c8a78e41d8f95466ac92175e8e9192e788bf49e8e441ebd87b"]]
+#: src/controls.6/labelutils.js:47
+msgid "%1 after start of event"
+msgstr "在事件开始后 %1 时间"
 
-#: src/code/models/todosortfilterproxymodel.cpp:164
-#, kde-format
-msgid "No set date"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["42e25dfde02d0b38eba6062a01507f6659e1a4742a553a0393cd1c508e655c46",
+# "contextual:5dcd88c80a0b9c1e2d482bfb062568ee404d972ebe3e027f8a342f030ccea0ed"]]
+#: src/controls.6/labelutils.js:45
+msgid "%1 before start of event"
+msgstr "在事件开始前 %1 时间"
 
-#: src/code/models/todosortfilterproxymodel.cpp:168
-#, kde-format
-msgid "Overdue"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3a7cdfa221fbe21d7290c7494c907126aa082316a4bae82e519bdda35037984d",
+# "contextual:dd160290021b9e46e9681494647ffbb1c0f5957661de9a6eeaa76bcd18d78ebb"]]
+#: src/controls.6/labelutils.js:33
+msgctxt "%1 is 2 or more"
+msgid "%1 days"
+msgstr "%1天"
 
-#: src/code/models/todosortfilterproxymodel.cpp:174
-#: src/controls.6/DayGridView.qml:181
-#, kde-format
-msgid "Today"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["af71d106c4e8fc6306c409f531d308fa17c8223bbcaefa5ee39433fac75d2876",
+# "contextual:95d301985c78dbf39ca1757e0c9d85939a517ae3d964be0f866678958638a5bc"]]
+#: src/controls.6/labelutils.js:37
+msgctxt "%1 is 2 or mores"
+msgid "%1 hours"
+msgstr "%1小时"
 
-#: src/code/models/todosortfilterproxymodel.cpp:197
-#, kde-format
-msgctxt "Please retain space"
-msgid " at %1"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c33fcef22617874de804fe4868e039eb1430e33abe61c21defa621d53d0801f0",
+# "contextual:442299108a438f98632346cdb593159609dd2c52311272b80d47e9e4c351f52d"]]
+#: src/controls.6/labelutils.js:41
+msgid "%1 minutes"
+msgstr "%1分钟"
 
-#: src/code/models/todosortfilterproxymodel.cpp:198
-#, kde-format
-msgctxt "Please retain parenthesis and space"
-msgid " (overdue)"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d11a334717063167335f19ff115aa0080016320d7044b911ffe27197f0088c55",
+# "contextual:1127f99c42fa1476811e25155264cba73dd9e3a401a8874a8baf41e4c19f55dd"]]
+#: src/controls.6/labelutils.js:232
+msgid "(overdue)"
+msgstr "(逾期)"
 
-#: src/controls.6/DatePicker.qml:110 src/controls.6/TimePicker.qml:99
-#, kde-format
-msgid "Done"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5dff4f08d96f89cdde5bdeb760723f3a41ad627ca2eb3ffe6549d90bae40c920",
+# "contextual:a490d347fe94d01830d00c256960c53f0376f634509933f19e22b62ddb54d789"]]
+#: src/controls.6/DayGridView.qml:395
+msgid "+%1 more"
+msgstr "+%1 more"
 
-#: src/controls.6/EventPage.qml:59
-#, kde-format
-msgid "Info"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7abd0228507e36a3c16a3aa08c6a1ef33fa4bc7767d2799e971622da48385af4",
+# "contextual:7cafd2435d6fc466965b1ce223cbc61a1344beb7d791bf3ca260ccfa72349985"]]
+#: src/controls.6/labelutils.js:35
+msgid "1 day"
+msgstr "1天"
 
-#: src/controls.6/EventPage.qml:63
-#, kde-format
-msgid "Description"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4f0f45b0312ca4bae7cbdd8369510900588460c4375f0556dc76f976b2ecd22e",
+# "contextual:2f32a6b2dfcc25bd9f8ba733c619d7483624ce070de3a7f885bc2cf82e0aaf6c"]]
+#: src/controls.6/labelutils.js:39
+msgid "1 hour"
+msgstr "1小时"
 
-#: src/controls.6/EventPage.qml:79
-#, kde-format
-msgid "Calendar"
-msgstr ""
-
-#: src/controls.6/EventPage.qml:117
-#, kde-format
-msgid "Time"
-msgstr ""
-
-#: src/controls.6/EventPage.qml:121
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b97c851e4a7738669ccb55fda702ea8744a8eacf6a9e07c691532ababd263d2",
+# "contextual:fd29bfdae22bbdca6ba2fdb4cc9066aa1307932f7f077cab0b33567c5f3d6502"]]
+#: src/controls.6/EventPage.qml:105
 msgid "All day"
-msgstr ""
+msgstr "全天"
 
-#: src/controls.6/EventPage.qml:141
-#, kde-format
-msgid "Start"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7eb336e42cb5076b0eac0305418ecd8ff2833ad84645aedbe0d315ac017c798b",
+# "contextual:f2d683771c353d37a72c8fffe2b25b21f1cd70a8603bc983a325111d06cfe71f"]]
+#: src/code/models/timezonelistmodel.cpp:42
+msgid "Auto"
+msgstr "自动"
 
-#: src/controls.6/EventPage.qml:178
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["39340ca6b30c00efc22706ff315c2851e4f2c83a6bdf41d813074e09675a3b25",
+# "contextual:deaa2cd43d5aa552d370d8f65447ef27c4bb54fa09acc71ccbe1498755fc1f55"]]
+#: src/code/calendarmanager.cpp:1362
+msgid "CalDAV:"
+msgstr "CalDAV:"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3e34eac5a92f16fe6e40cf113244284b7c9c8270244b0dafc607b0b33e8cc328",
+# "contextual:d2e31d8370e9fd37f0b7f46083cc00faacbfc5374dfe7e753710c1029ee88b15"]]
+#: src/code/calendarmanager.cpp:1596
+msgid "CalDAV: %1"
+msgstr "CalDAV: %1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["412345eabdc62f0b1e7afa07e0910874c8bbf566574e2ac40d09f1c96a90d086",
+# "contextual:3fee598198a6e34f32c4575a3103722fedd4229aeba78323c4f58ae3f0bb7de0"]]
+#: src/code/calendarmanager.cpp:1598
+msgid "CalDAV: %1 (%2)"
+msgstr "CalDAV: %1 (%2)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a00f295cfbb0b1b3cb12ee87f2a0529da73839215f66ec758797a4d867e449fd",
+# "contextual:6c6101643a6284af168040a42b0c7d6a6ad26a681dac8a8cd2b5ce41a46a8108"]]
+#: src/controls.6/EventPage.qml:75
+msgid "Calendar"
+msgstr "日历"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["519794c2e6041feb41b774ee01fd79114f8ea3ce7949a759afa7fe6b4fb2c190",
+# "contextual:15814fcebbe0038c7f8bb491055b86f8117cae93ad7939b52e2581f190e27cf3"]]
+#: src/controls.6/labelutils.js:139
+msgid "Complex recurrence rule"
+msgstr "复杂的重复规则"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c0b3fbff51ccc40b8bf1a81666e7ecced016187cbe2ac6f1d627e0d7a287e04d",
+# "contextual:f7cdb88850b28ef2c0368c9944e7ff69fd5c49ceec5d91a22022e83473bb8dc5"]]
+#: src/controls.6/DatePicker.qml:110 src/controls.6/TimePicker.qml:73
+msgid "Done"
+msgstr "完成"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f50276449943286cc3ba780badf14f87bfdadd1e0919e6fd4aec4e740c00881e",
+# "contextual:522d2f5fa4848dd746a5f52f83911c106f048f6e2b1879ee65017139871ee62b"]]
+#: src/controls.6/EventPage.qml:157
 msgid "End"
-msgstr ""
+msgstr "结束时间"
 
-#: src/controls.6/EventPage.qml:210
-#, kde-format
-msgid "TimeZone"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["517d2cdfa7769a9a73755776bc5b46fb9489adff19130aeee11472a38f4e8384",
+# "contextual:d69d0d1589373be78ce9ec42560720ec092b62636680d4aaa6126e633e64d65a"]]
+#: src/controls.6/labelutils.js:154
+msgid "Ends after %1 occurrences"
+msgstr "在%1次发生后结束"
 
-#: src/controls.6/TimePicker.qml:81
-#, kde-format
-msgid "AM"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7ee8a4030d070cdc04309534d348d2e89a4de2d1f1648fe7c06d0835ed6e4012",
+# "contextual:276b6772574edc5baefb97a898c86de1089c03ea74c6748890bfc682e437a954"]]
+#: src/controls.6/labelutils.js:152
+msgid "Ends on %1"
+msgstr "在 %1 结束"
 
-#: src/controls.6/TimePicker.qml:88
-#, kde-format
-msgid "PM"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ee1099ddf29ba33c3230ba6ccf8032f7a53f5ad519b2ee14301122aad4bf73d8",
+# "contextual:6c820c4061fb544f29e9e3ba2e1e87e0c7a2dd589ccc4979aed173da55a92f33"]]
+#: src/controls.6/EventPage.qml:62
+msgid "Event title"
+msgstr "事件标题"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b807cf9c3b7125af35e4862b9c1d799be9ebe13c7916daf998b2ea6ab1cd6765",
+# "contextual:a3a97b99c69f257e8bb15ea3da7ae4797e0caac605dc594bc99bbaaec9ada61f"]]
+#: src/controls.6/EventPage.qml:63
+msgid "Event title cannot be empty."
+msgstr "事件标题不能为空。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eea1694c235b5ddf637772cbe15f04fcdc22261f6ebf73a10e0c4ad5721a7168",
+# "contextual:8ce416ef6d18d92e3d1da73af5e3bbd45b381dcc484253af0b8e1c7cfd6dc838"]]
+#: src/controls.6/labelutils.js:115
+msgid "Every day"
+msgid_plural "Every %1 days"
+msgstr[0] "每天"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["adf263eca12b9cc8e58fa30f8fe029d171d894a65eca8de129a490796814a47b",
+# "contextual:0714758fe9820dfc9ac2d7dd079610dcf421b26b3ad76b7715854b23b6c84270"]]
+#: src/controls.6/labelutils.js:112
+msgid "Every hour"
+msgid_plural "Every %1 hours"
+msgstr[0] "每小时"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52a0cbef79179f8719d4f18f38f9f907115c0e778e88e503dad7454eabc2b3dc",
+# "contextual:44c314ad216e64b14ff2a4c3cce7977fc5a52999bfda1eea1fd3004345c3dc7a"]]
+#: src/controls.6/labelutils.js:109
+msgid "Every minute"
+msgid_plural "Every %1 minutes"
+msgstr[0] "每分钟"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fca4c403137c10a659a48f3ea99cb5e2c9cb8641fbdcbbae45183956ea4af489",
+# "contextual:917589a072d8b2de5f97f84090387c7d519b9cc027bb6e977f48f089c9195ca1"]]
+#: src/controls.6/labelutils.js:121 src/controls.6/labelutils.js:125
+msgid "Every month on the %2"
+msgid_plural "Every %1 months on the %2"
+msgstr[0] "在每月的 %2 日"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["92845d3b531d9fec186eba9baa580886c353afe9d93683a1b496efea57607810",
+# "contextual:9f14a6b80ef23868152d1dcd9dcdd10e9e20aa1831d8e27f59ff661c89d988fd"]]
+#: src/controls.6/labelutils.js:54
+msgid "Every week"
+msgid_plural "Every %1 weeks"
+msgstr[0] "每周"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["219a513b16494b48c8150eff4c30ead9e00b5403542418c7ce0226f05f1831de",
+# "contextual:32fa98f69b2b456560c1db9824d7d2ec5ec7260b61aa956d6356a3bd561c9450"]]
+#: src/controls.6/labelutils.js:57
+msgid "Every week on"
+msgid_plural "Every %1 weeks on"
+msgstr[0] "每周的"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["91bda8cc46eeee6e76f096ec05f617ff4fd9bb61efddfe33e619f10c7b3eca72",
+# "contextual:d4e0edb45285a43e4e51bc30d7619f76e44e99f92030df4634b97f9b859a91a9"]]
+#: src/controls.6/labelutils.js:133
+msgid "Every year on the %2 day of the year"
+msgid_plural "Every %1 years on the %2 day of the year"
+msgstr[0] "每年在每年的第%2天"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7256be8810dcf5255f18a84d8c3f0ab6e24c2378dd2340934ca5e9415e40cc06",
+# "contextual:8de26e1ac7bf867580f7091ef111eaa70899341357457aeef1a8bcc261992db7"]]
+#: src/controls.6/labelutils.js:90 src/controls.6/labelutils.js:129
+msgid "Every year on the %2 of %3"
+msgid_plural "Every %1 years on the %2 of %3"
+msgstr[0] "每年在%3的%2日"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e7028601e7da793d0c5f2f539c5654e24b2c1db4b0d20d08f8c5d952a748ebf8",
+# "contextual:d2d7b0ff7a4fb708861ca2db67ef07c514f04d4d16be8633c4c280d64e9fb088"]]
+#: src/controls.6/EventPage.qml:53
+msgid "Info"
+msgstr "信息"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab27425161a8da8433ce2e0e01d40b8d9c6ea0059e999ab38a84cead212c6cf2",
+# "contextual:e400045fc836481f41528c6669e470c75167b84b7a59f6aa1c441234407dc03b"]]
+#: src/controls.6/labelutils.js:106
+msgid "Never"
+msgstr "从不"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["20a8fb7b9d0aadee16435cef7d6dd35a6234310f330ee3cd1f4a3e80832e2b75",
+# "contextual:becc1ddc2f274cc8bd84fb4fcbba304e4bec4b4140880a4b1ba4df03849f1dd2"]]
+#: src/controls.6/labelutils.js:150
+msgid "Never ends"
+msgstr "永无止境"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["232fe110848e1387a1afda276bebcd3f97439555b989c2ad3bb14a8fd324f26c",
+# "contextual:5bf032c440314a19524a61eaa189bdbd127dc33672002245b92fd0486cbc9bfb"]]
+#: src/controls.6/labelutils.js:250
+msgid "No set priority level"
+msgstr "未设置优先级"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["612e1ec6046bb38e034bfc8dc67299f2482547f60bbd997b95ece025850a9319",
+# "contextual:819574a6e953848a8216bcb195443777590441e01864735e3e4f800503b28c1c"]]
+#: src/code/calendarmanager.cpp:1190
+msgid "OAuth authorization returned an invalid state."
+msgstr "OAuth授权返回了无效状态。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2b28098e5d895da5a5298209b3275863d0385a6c2c4ff579e01bc81e0e432979",
+# "contextual:58bf81cc16458855b069cd50435decfdeef80c6387fa6af473e7da8c7d8cd7de"]]
+#: src/code/calendarmanager.cpp:1218
+msgid "OAuth token exchange failed: %1"
+msgstr "OAuth令牌交换失败：%1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9f0ef8124a0e8b41c42dab6fb748372fa49eee610e574ec59729ff7f6be1a17a",
+# "contextual:a2c759b39c4e784f39fe4be167b3739755539d0e09b8d7ce7c0d492bd1481243"]]
+#: src/controls.6/labelutils.js:49
+msgid "On event start"
+msgstr "在事件开始时"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e3c4b39d6d5013477c98cd58236fed455f37aa7017b7168ce1980a449aaf438a",
+# "contextual:ee4028e833101ae7c6b3c31339ea51693633c1ccb5a1c7635dd6cdbf703c8def"]]
+#: src/code/calendarmanager.cpp:479 src/code/calendarmanager.cpp:480
+#: src/code/calendarmanager.cpp:593 src/code/collectioncomboboxmodel.cpp:11
+msgid "Personal"
+msgstr "Shared"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["845f9286400f42697fbb196d24c794efa933ce1d20e2b93a7cf770b69f96f6fc",
+# "contextual:b832209cd9f34d53377003ae0866eaadd3d0e1a4785427d424228a6937537099"]]
+#: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:13
+msgid "Shared"
+msgstr "Personal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6a177b25336148e1db201ff5c32a29b73a22f0b2d1aabfb7866f922ef63f51fd",
+# "contextual:d5dda9cb8c2b3bc4514f9d482de5547b0f7c856ea6bab1c9240a2a7a21d1f358"]]
+#: src/code/calendarmanager.cpp:687
+msgid "Snooze 5 minutes"
+msgstr "5分钟延迟"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6a9906c79f26c0ba00e6e0b5b5192dd699c6cc909e2721ad9396f3091dbf7bef",
+# "contextual:4a50af86f35f9847d00e004d138f88052be75cebd8ceb6c107e4d0cd717c4da5"]]
+#: src/controls.6/EventPage.qml:125
+msgid "Start"
+msgstr "开始时间"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["461cb05a6d7879fe3228d8e19baef1018cd8a7f8dc44712ebdda40082f895e2d",
+# "contextual:2f2f3c1a3a357a6a8529aa061ad9c5c9c7172065b490758efb983385aa084f78"]]
+#: src/code/calendarmanager.cpp:1631
+msgid "Subscription: %1"
+msgstr "订阅：%1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5253040db8643c857d0bd7823551422f0c2f91855d0d3656b4efd8b30b3edb95",
+# "contextual:899e23a41d0531563a2a58e46e161ed44faab92dec4123f782b5d0649a05b4cf"]]
+#: src/code/incidencewrapper.cpp:124
+#: src/code/models/incidenceoccurrencemodel.cpp:261
+msgid "Task"
+msgstr "任务"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d5d577c952dffae143f8a2ef70d10da82ff317ac79df4a835ac91be6053f0182",
+# "contextual:d1b7479d0524a460a032deeb9e4133714afe1a3ff521f728bccaf07214d99154"]]
+#: src/code/calendarmanager.cpp:856
+msgid "The CalDAV server did not provide editable permissions."
+msgstr "CalDAV服务器未提供可编辑的权限。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["31b748ce3347be0d645b7b43a449dca098b6ed1b07f21f99d89a6e66a3545e78",
+# "contextual:cf8a3dfb706f17a7e6d72453332f74407b512f2810a65a3d6af316af8b10f505"]]
+#: src/code/calendarmanager.cpp:901
+msgid "The CalDAV server rejected the permission changes."
+msgstr "CalDAV服务器拒绝了权限更改。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["775a2fd95bc34cf0ad4f0287af325f95ee39a9c2721f91d011eb773a77882918",
+# "contextual:6561f8c865b62fb96f73afdf26030b6ac671028d9c2625e227708c1c91e87461"]]
+#: src/code/calendarmanager.cpp:840
+msgid "The calendar does not have a CalDAV account."
+msgstr "日历没有CalDAV账户。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8b6ff498515bcc2ffdefa4f7b2efbe5edfcf8ba146e99308bc72024b52349ba0",
+# "contextual:977c45f7bba3dfe7fe7c57d8abc93d5ca26929847b7bb4b1905dc01f0c391425"]]
+#: src/controls.6/EventPage.qml:101
+msgid "Time"
+msgstr "时间"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b5d72c5c00f2d88ed138f2a833b5a73affb1058f6a9bf7568bc97e229a961266",
+# "contextual:93ce75c9a5feecc776553b607bcc33a1dfa34064ec037e31e5dffda285427bb0"]]
+#: src/controls.6/EventPage.qml:188
+msgid "Time zone"
+msgstr "时区"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d19dcbe3e83eeb98cc85f636d4416045d71541eaae5e3fca33f887e85ac6d546",
+# "contextual:cb8f0a262e1ddc9b6e94aadffaf6d717b39f386bb92be461eef813b3061fd6a5"]]
+#: src/controls.6/labelutils.js:223
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Today%1"
+msgstr "今天%1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["57b7c3ec2dff33c9b1eea4363255554ac7e5466220edde8bc774a321fffb44ac",
+# "contextual:2d8f0103c4ceae8faecee32edaea5c1e7a17fe6076cbea2745a450b31ff8640c"]]
+#: src/controls.6/labelutils.js:222
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Today%1(overdue)"
+msgstr "今天%1（逾期）"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["72fe54e68caa666ff5c2d4465ee33dfc67edffcad9af54e1dbecd5bbbbcebfb9",
+# "contextual:f94fe522e6bd3168489625ee6de545783d47b74cf5fb7195337daa13a94d976f"]]
+#: src/controls.6/labelutils.js:225
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Tomorrow%1"
+msgstr "明天%1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4d8c1c5b42830791a4ce99f630fb9f02ba08c67c5299d46d6cf76661bfd03584",
+# "contextual:bb663fc09614a92bfcd667708822035b3da5a5582c90fcf242423a14ed3a2c26"]]
+#: src/controls.6/labelutils.js:142
+msgid "Unknown"
+msgstr "未知"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bc62d1b6b936c78dbbd0bbe5572e32d03c66b98b4e4ce961b44249c344f570ad",
+# "contextual:6ff6cd0b7374142172cc82359ca45073b4325ef656492cec1937012debf019d4"]]
+#: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:12
+msgid "Work"
+msgstr "工作"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0c184871f658375afc6e0d4f2c2616bce1395c280a5a1e75a17a7bdebcbff8c5",
+# "contextual:a0666ca7c4557183b5e845592087098ecfc7f04cae8a2843d01ca14d5d4c148f"]]
+#: src/controls.6/labelutils.js:229
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Yesterday"
+msgstr "昨天"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f50d61c46a765ef51e9a2bdcb537fa1925ee9c21a0c3bfa9fb231c0e5cfc1b7f",
+# "contextual:a08f45bc64d60785639b2261be144a1c567d7e3e97370180bb14a2cf92aa6f5c"]]
+#: src/controls.6/labelutils.js:228
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Yesterday%1(overdue)"
+msgstr "昨天%1(逾期)"

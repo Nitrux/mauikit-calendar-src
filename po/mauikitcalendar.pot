@@ -1,0 +1,309 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the mauikit-calendar-src package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: mauikit-calendar-src\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-calendar-src/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/controls.6/labelutils.js:218
+msgctxt ""
+"%1 is the time, spaces included to allow use of 'empty' string when an event"
+" is allday and has no time"
+msgid " at %1 "
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1634
+msgid "%1 (%2)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:240
+msgctxt "%1 is the priority level number"
+msgid "%1 (Highest priority)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:248
+msgctxt "%1 is the priority level number"
+msgid "%1 (Lowest priority)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:244
+msgctxt "%1 is the priority level number"
+msgid "%1 (Medium priority)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:242
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-high priority)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:246
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-low priority)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:47
+msgid "%1 after start of event"
+msgstr ""
+
+#: src/controls.6/labelutils.js:45
+msgid "%1 before start of event"
+msgstr ""
+
+#: src/controls.6/labelutils.js:33
+msgctxt "%1 is 2 or more"
+msgid "%1 days"
+msgstr ""
+
+#: src/controls.6/labelutils.js:37
+msgctxt "%1 is 2 or mores"
+msgid "%1 hours"
+msgstr ""
+
+#: src/controls.6/labelutils.js:41
+msgid "%1 minutes"
+msgstr ""
+
+#: src/controls.6/labelutils.js:232
+msgid "(overdue)"
+msgstr ""
+
+#: src/controls.6/DayGridView.qml:395
+msgid "+%1 more"
+msgstr ""
+
+#: src/controls.6/labelutils.js:35
+msgid "1 day"
+msgstr ""
+
+#: src/controls.6/labelutils.js:39
+msgid "1 hour"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:105
+msgid "All day"
+msgstr ""
+
+#: src/code/models/timezonelistmodel.cpp:42
+msgid "Auto"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1362
+msgid "CalDAV:"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1596
+msgid "CalDAV: %1"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1598
+msgid "CalDAV: %1 (%2)"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:75
+msgid "Calendar"
+msgstr ""
+
+#: src/controls.6/labelutils.js:139
+msgid "Complex recurrence rule"
+msgstr ""
+
+#: src/controls.6/DatePicker.qml:110 src/controls.6/TimePicker.qml:73
+msgid "Done"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:157
+msgid "End"
+msgstr ""
+
+#: src/controls.6/labelutils.js:154
+msgid "Ends after %1 occurrences"
+msgstr ""
+
+#: src/controls.6/labelutils.js:152
+msgid "Ends on %1"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:62
+msgid "Event title"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:63
+msgid "Event title cannot be empty."
+msgstr ""
+
+#: src/controls.6/labelutils.js:115
+msgid "Every day"
+msgid_plural "Every %1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:112
+msgid "Every hour"
+msgid_plural "Every %1 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:109
+msgid "Every minute"
+msgid_plural "Every %1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:121 src/controls.6/labelutils.js:125
+msgid "Every month on the %2"
+msgid_plural "Every %1 months on the %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:54
+msgid "Every week"
+msgid_plural "Every %1 weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:57
+msgid "Every week on"
+msgid_plural "Every %1 weeks on"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:133
+msgid "Every year on the %2 day of the year"
+msgid_plural "Every %1 years on the %2 day of the year"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/labelutils.js:90 src/controls.6/labelutils.js:129
+msgid "Every year on the %2 of %3"
+msgid_plural "Every %1 years on the %2 of %3"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/controls.6/EventPage.qml:53
+msgid "Info"
+msgstr ""
+
+#: src/controls.6/labelutils.js:106
+msgid "Never"
+msgstr ""
+
+#: src/controls.6/labelutils.js:150
+msgid "Never ends"
+msgstr ""
+
+#: src/controls.6/labelutils.js:250
+msgid "No set priority level"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1190
+msgid "OAuth authorization returned an invalid state."
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1218
+msgid "OAuth token exchange failed: %1"
+msgstr ""
+
+#: src/controls.6/labelutils.js:49
+msgid "On event start"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:479 src/code/calendarmanager.cpp:480
+#: src/code/calendarmanager.cpp:593 src/code/collectioncomboboxmodel.cpp:11
+msgid "Personal"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:13
+msgid "Shared"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:687
+msgid "Snooze 5 minutes"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:125
+msgid "Start"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:1631
+msgid "Subscription: %1"
+msgstr ""
+
+#: src/code/incidencewrapper.cpp:124
+#: src/code/models/incidenceoccurrencemodel.cpp:261
+msgid "Task"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:856
+msgid "The CalDAV server did not provide editable permissions."
+msgstr ""
+
+#: src/code/calendarmanager.cpp:901
+msgid "The CalDAV server rejected the permission changes."
+msgstr ""
+
+#: src/code/calendarmanager.cpp:840
+msgid "The calendar does not have a CalDAV account."
+msgstr ""
+
+#: src/controls.6/EventPage.qml:101
+msgid "Time"
+msgstr ""
+
+#: src/controls.6/EventPage.qml:188
+msgid "Time zone"
+msgstr ""
+
+#: src/controls.6/labelutils.js:223
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Today%1"
+msgstr ""
+
+#: src/controls.6/labelutils.js:222
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Today%1(overdue)"
+msgstr ""
+
+#: src/controls.6/labelutils.js:225
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Tomorrow%1"
+msgstr ""
+
+#: src/controls.6/labelutils.js:142
+msgid "Unknown"
+msgstr ""
+
+#: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:12
+msgid "Work"
+msgstr ""
+
+#: src/controls.6/labelutils.js:229
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Yesterday"
+msgstr ""
+
+#: src/controls.6/labelutils.js:228
+msgctxt ""
+"No space since the %1 string, which includes the time (or not), includes "
+"this space"
+msgid "Yesterday%1(overdue)"
+msgstr ""
