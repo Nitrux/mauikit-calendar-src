@@ -21,7 +21,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3cad6d211c5c1690adf05367dd24f90e5c2e1b2b82d846ad667c1de7631c00d6",
-# "contextual:bacddc6fbd8d151e5bece061b3fafe208a90ac5bffd1f8a9555d40f281282f89"]]
+# "contextual:e832cd2f88fe9b1681859ce60de6955bc8b79e50f6a70fde37361fe1d98ba4ad"]]
 #: src/controls.6/labelutils.js:218
 msgctxt ""
 "%1 is the time, spaces included to allow use of 'empty' string when an event"
@@ -31,34 +31,34 @@ msgstr "Às %1"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["412345eabdc62f0b1e7afa07e0910874c8bbf566574e2ac40d09f1c96a90d086",
-# "contextual:cbe44dcde6c9cb9a90fc60724c8500b661bb1e086ea52157dcf7d37ee4bcacc1"]]
+# [["c5485ae049004e3c1ee41a8eab20b6ff4e4a4ac6554087a2926d87e97bfdf83a",
+# "contextual:41d29bc8d4d23f56ebfe56b0373a50d0115dc1294e5f3b2799f1e460211ed46d"]]
 #: src/code/calendarmanager.cpp:1634
 msgid "%1 (%2)"
-msgstr "CalDAV: %1 (%2)"
+msgstr "%1 (%2)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["17f5c54a3ad25f5dc5e9b1b0d5ca7dd1d3cb05a0abc6d207f8302711ef779e24",
-# "contextual:dcc17b7ae025221f54f8281d7698c5baee1d472d55cfe234be163e5a75ad8194"]]
+# [["b5b9c448132defa9ed4a914c49cbe96517a98ee7ef953a313bcde268324a6f87",
+# "contextual:f955328f90a2f80a1c0cb04387a688a7ddff0ceae157949547d4ddc106b035a5"]]
 #: src/controls.6/labelutils.js:240
 msgctxt "%1 is the priority level number"
 msgid "%1 (Highest priority)"
-msgstr "%1 (Maior prioridade)"
+msgstr "%1 (Alta prioridade)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e77e0713b161e4315f4a3129624ab66ad13f91d51629806c288a5d3c877c14da",
-# "contextual:e7a43c9e9ed28755c8915eac43a5122cd8d4c72ebea021c1fafc05431699bba5"]]
+# [["c9a6b3dc1553157fe19bcf6cd5e97821911e45807aaac8fb5c0af40582333558",
+# "contextual:df22c4eacb2f11fc8e9823ed7006ceb834648a5799b73532878855e383804010"]]
 #: src/controls.6/labelutils.js:248
 msgctxt "%1 is the priority level number"
 msgid "%1 (Lowest priority)"
-msgstr "%1 (Menor prioridade)"
+msgstr "“%1 é o número do nível de prioridade” ("
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d7b7a83031e96eae454bcfcd0c7de2d47fc977ad339260e20d777bc14231fde9",
-# "contextual:b8ab3c69aa249e517ec2dca6ad832427adbfffed9c3455913ddb0c3444e977a9"]]
+# "contextual:e6f71df949671a328f663d5c88177eb1661dd31d93b5f933ae7ed1d00b4474ef"]]
 #: src/controls.6/labelutils.js:244
 msgctxt "%1 is the priority level number"
 msgid "%1 (Medium priority)"
@@ -67,7 +67,7 @@ msgstr "%1 (Prioridade média)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7e9af66a7522035af8c3aebf6e410851feac45dd954b73c9be362ac013eb0a3f",
-# "contextual:0a671f28e5576c92fc2ac7d0c09d87d3767d8e763656df8c76117d41d9ab6d39"]]
+# "contextual:67c86ae8560af83457d6a4ad82214dd49e7de92bc2597fed7828cf95a8c25766"]]
 #: src/controls.6/labelutils.js:242
 msgctxt "%1 is the priority level number"
 msgid "%1 (Mid-high priority)"
@@ -75,67 +75,67 @@ msgstr "%1 (Prioridade média-alta)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["643560aa400b196b06069a731c5405f2932d886f162a8ddfe50d666a1334a65c",
-# "contextual:eb2ba7e3340b0b35bd9042f30905b8cb16a4d873081cd7ea98da797e55d9a4c9"]]
+# [["9d3414c8eed8d3a97130817b3e8bb77ed03e46130eec342c05a73d14fd03678c",
+# "contextual:2a9b024f245bf50c627a3e89cc65e8a7ec82d4f5872b0273174f1510bc79734c"]]
 #: src/controls.6/labelutils.js:246
 msgctxt "%1 is the priority level number"
 msgid "%1 (Mid-low priority)"
-msgstr "%1 (Prioridade média-baixa)"
+msgstr "%1 (Prioridade médio-baixa)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["17e63f4e93278f5a68994d381e6602b50c7e2e4cac584ab0afb22f1476c69af8",
-# "contextual:65fc09636d9338f4e00f07fe05742da69802a737479566c92ed27c73276e5a19"]]
+# [["0c207564c7bd66872870a858537b600f2421fd5e6bab9b85b99ee0343e533c79",
+# "contextual:8e2308ad85924c15a0aa75fa94479888e12f9b77b81a9ea86505de6e97a46b94"]]
 #: src/controls.6/labelutils.js:47
 msgid "%1 after start of event"
-msgstr "%1 após o início do evento"
+msgstr "%1 Após o início do evento"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a0dc003ce44df8c5561f0beb0404e72f2d2faec8893bcd18a66303b75ec71ef2",
-# "contextual:1ee65d76b06886a5a6c67c9cca608f04d7ef73e1b3f61f9d34258aa79acbf5fe"]]
+# "contextual:23e784d5332860a3764273eb1c4fc9ed618bbf469ee26925712441136ddffd18"]]
 #: src/controls.6/labelutils.js:45
 msgid "%1 before start of event"
 msgstr "%1 antes do início do evento"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6424750f2c1e5f1ce4a37a9a61481f18c17c318b165c329fab83ee311ce49c46",
-# "contextual:4e7239dd06bfde0912e25fccd9d94085ff1f7a519bf7190fd7c8b79cefaa513b"]]
+# [["da8d262ba0b463af5e2a2e4ef1ca30e714a195cf79c758cbd18e239760cf94da",
+# "contextual:a1b97ab129f7ebdb6dafe80df02126fe2f5fe666b971b12865d69348659ef376"]]
 #: src/controls.6/labelutils.js:33
 msgctxt "%1 is 2 or more"
 msgid "%1 days"
-msgstr "%1 dias"
+msgstr "%1 2 dias"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["cf45846fdfd9d2baaa87db659ebfbae3be1b4d3c634aaf5742477fd8562330cb",
-# "contextual:73b35bf2a602ede1851f95c6b0a5d86d794f9e6b229c4e8c007a4db86bc024ea"]]
+# [["6433aef7f527b34ad3bf765944cfcd0a51f61460b4ff904bd7851ad9c4557f54",
+# "contextual:35236d872b2a9b0cae59f44b93e036b4fbd22298f2594e8289cc80a698d93591"]]
 #: src/controls.6/labelutils.js:37
 msgctxt "%1 is 2 or mores"
 msgid "%1 hours"
-msgstr "%1 horas"
+msgstr "%1 2 horas ou mais"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8c69a78449653e28f72e915419be90c24468d14f302455826acb8a256a1723f0",
-# "contextual:27d496428c16b5e0a521c5f0f2ee073224fe2ff2175f661c99629e1c4be76430"]]
+# "contextual:3de10a18788012c91cb6a754ad7fd01591dc2fdfbbe1393a37d96256ee69f325"]]
 #: src/controls.6/labelutils.js:41
 msgid "%1 minutes"
 msgstr "%1 minutos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["dbdb7572309806a991c269e9ef163cfbf29e8503c34add2cd9a37da5197d65c5",
-# "contextual:6a3d231a56e76fcbe0c8de8d23ae5792032fb9a87e218ddbe6f52dd27bbd3e44"]]
+# [["a5adcc074657b98856cd8d3c4d60c20b1b7491e93ca1b51f9d4629ba4475abc3",
+# "contextual:7a3d2c074a2d7d581f7c847c18be4003e03ece711f799a4ea1d37a54485fdc80"]]
 #: src/controls.6/labelutils.js:232
 msgid "(overdue)"
-msgstr "(overdue)"
+msgstr "(vencido)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9d3554d4f5e07c0e85df23f438aa597f5f6010cc148375eb1c3eba748356ed33",
-# "contextual:215ab0141fc3efa8c9eb962e15dac6e9333774b306cd53e311107856196451ec"]]
+# "contextual:e33f97b734429cf9f191a2dc12212fc979cc29fee76f09926dbafdac23772dea"]]
 #: src/controls.6/DayGridView.qml:395
 msgid "+%1 more"
 msgstr "+%1 mais"
@@ -143,7 +143,7 @@ msgstr "+%1 mais"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f2beffdd5114716b7800ee93e66b6479d9e35b5b19a94c2642a6af783bbce2ac",
-# "contextual:fcf3789f1a1769667b569b26d411897523159bd3571bdea9249e1fc8ef5a1077"]]
+# "contextual:fe83d69450704acce6fe09bd1dab2c56d78a34c66c31f5f374d777af80ab718e"]]
 #: src/controls.6/labelutils.js:35
 msgid "1 day"
 msgstr "1 dia"
@@ -151,7 +151,7 @@ msgstr "1 dia"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7e93c7711c405c7eb24401dd7bf1456d51b494f780e16b6d4919ef9e2b9e1a7b",
-# "contextual:4dcbfc8b3a9bd4bf39ea93121a70271cb514cb708e2ace6b8186278a30d8b869"]]
+# "contextual:09370b616a0f4ce9bbb2453be42b10c282974256a629512766a80a1b38eaea5d"]]
 #: src/controls.6/labelutils.js:39
 msgid "1 hour"
 msgstr "1 hora"
@@ -163,7 +163,7 @@ msgstr "O dia inteiro"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b803f24d52edd7bc295adf4b9d7d325d49ecedc5268041416d1d31821168ffa5",
-# "contextual:27fd00a68ffda9313404d4e8b6db3c6f4de9426b80dcf5ea4785fc6e8d9b7b21"]]
+# "contextual:e99a647bd3e78dfe82aeec3c8a1d7c8a46a91072e2cab67ef368ac4e11481ebe"]]
 #: src/code/models/timezonelistmodel.cpp:42
 msgid "Auto"
 msgstr "Automático"
@@ -171,7 +171,7 @@ msgstr "Automático"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["39340ca6b30c00efc22706ff315c2851e4f2c83a6bdf41d813074e09675a3b25",
-# "contextual:8d44cd7adaa0e33e0dd33380b80e559cb83abab45c2333c0d917c398d5293335"]]
+# "contextual:860af5c41571593be758bfc59865ed0ae50f9ab2fcc0f5c1fbd1b03bb20714a0"]]
 #: src/code/calendarmanager.cpp:1362
 msgid "CalDAV:"
 msgstr "CalDAV:"
@@ -179,7 +179,7 @@ msgstr "CalDAV:"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3e34eac5a92f16fe6e40cf113244284b7c9c8270244b0dafc607b0b33e8cc328",
-# "contextual:9d8bd1c047cb15e852aa00da38ce6c64e5dd8c8ba594096162ce1dabc91700b6"]]
+# "contextual:532952ed4e9249d19ffb867dcf7bda209c744517edb572d2d96bb3222f3f19fe"]]
 #: src/code/calendarmanager.cpp:1596
 msgid "CalDAV: %1"
 msgstr "CalDAV: %1"
@@ -187,7 +187,7 @@ msgstr "CalDAV: %1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["412345eabdc62f0b1e7afa07e0910874c8bbf566574e2ac40d09f1c96a90d086",
-# "contextual:848f8081b2feddc97cbcfdace871e538ab4b7dcf8844136c383b4411da674eca"]]
+# "contextual:1512ccbdcd5ca78b78a08c4ad84cdb4277ac2563ef6b81a0db327793a2ba042e"]]
 #: src/code/calendarmanager.cpp:1598
 msgid "CalDAV: %1 (%2)"
 msgstr "CalDAV: %1 (%2)"
@@ -199,7 +199,7 @@ msgstr "Calendário"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["52e2b5a37d213ddbaab0129587755a2098adad5fcaa09ee6921e0006b44d686d",
-# "contextual:8dcd8f672e4ab27122d54c15edcea28f300c29557e8b5dc51e302b41b04eaea5"]]
+# "contextual:f0cd7309e517eb3a51cbc4b12e39979262b415b2a0922f6d1417474a7512a40a"]]
 #: src/controls.6/labelutils.js:139
 msgid "Complex recurrence rule"
 msgstr "Regra de recorrência complexa"
@@ -215,7 +215,7 @@ msgstr "Fim"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3c6a802b128177f21c0ffcbb3724050a41c06ecd84f9df24b77a7a3e7089e92b",
-# "contextual:2948ffbca948557ae83879557232af8410f187653b5e087f4e48f9184c909cb5"]]
+# "contextual:a41c990867edc97af96b40290a26c5a5f11cce90240b568cbf7940e7d7546ff4"]]
 #: src/controls.6/labelutils.js:154
 msgid "Ends after %1 occurrences"
 msgstr "Acaba após %1 ocorrências"
@@ -223,7 +223,7 @@ msgstr "Acaba após %1 ocorrências"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4bbad590911855cd21aa034268d09169b3cc9bfd09cea9eba6a86f050553d532",
-# "contextual:29cd7bb72221d90e0dcf16a9ac53b6be799ba5348c137ccf3f4d7a0efdaf6984"]]
+# "contextual:71ada22476262109d9df745a31734ceeecf48d8468eae4dba1dc73d3fd3dc1b1"]]
 #: src/controls.6/labelutils.js:152
 msgid "Ends on %1"
 msgstr "Acaba em %1"
@@ -231,7 +231,7 @@ msgstr "Acaba em %1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["435f93938d0d1b655bbfd8e39b949f696af138e5c9ed7a86bfd89aa3eb0bbe37",
-# "contextual:3b3035178c88f01f92494d0ce68cfbea3b1e605b6aab7c874d1bebd9007c4f64"]]
+# "contextual:8dc9a3a50d9d99c63ef00e6052e08ea48d8b8f522d40b2fdbdd039074b6a493e"]]
 #: src/controls.6/EventPage.qml:62
 msgid "Event title"
 msgstr "Título do evento"
@@ -239,7 +239,7 @@ msgstr "Título do evento"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c380ad509fa22f1a3747a5390157a9e1ba275d52bad3ee182b0422b13413626a",
-# "contextual:d045fbcb60df1f369e858664c5555b2243a8f622a498ea2737f559c7e5b0e735"]]
+# "contextual:2c5a5d8b63994f63ea0b00b1484dd776df7fd6d43b10a19da353fd29363e8307"]]
 #: src/controls.6/EventPage.qml:63
 msgid "Event title cannot be empty."
 msgstr "O título do evento não pode estar vazio."
@@ -247,9 +247,9 @@ msgstr "O título do evento não pode estar vazio."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["041d3c29c8f1d73993e879dc1e8bada034f330d5844f2ef1b6192f67bf4cd9cc",
-# "contextual:9ee4050a9b14fb035ad44ca4b96f5c6721a89e81efb8e3092a1412d680cd4e2f"],
+# "contextual:be3dc9c041ed2a95865b1166aefbdb5d4faff965a0e6029e3c9fb13edc0ce230"],
 # ["96f9db018d409dcf1d884a304980a8d3e3b2fa8f12975615dd1a22f9337bf4be",
-# "contextual:4d85aa0affa264401c9187abcdb3dbafe76a4078e03cd58019fc11cc1d59a4cd"]]
+# "contextual:05b318dfc1b47be39bd72e8d7c812617fac37ba5beaddf918a65697e0c1cb644"]]
 #: src/controls.6/labelutils.js:115
 msgid "Every day"
 msgid_plural "Every %1 days"
@@ -258,22 +258,22 @@ msgstr[1] "A cada %1 dias"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["00ed345f6473b64393786b14878ec3a2391401caa9343cb65dd0c58fbf62e990",
-# "contextual:efaa73920f857121838dc49716e82765d960d89576ae1892bd4eef36e1032c3d"],
-# ["261e5f4bb20262df31c1f5459fdc138f04d1b61312236f8c006eb66ae343d38a",
-# "contextual:82b48c09cf8683d7279d6066d0dbeb6adc6618bdca9f2179d9555f82de131d87"]]
+# [["261e5f4bb20262df31c1f5459fdc138f04d1b61312236f8c006eb66ae343d38a",
+# "contextual:d55671a1bfca49646b713f1105648e039d25aa94f04fe675e8c7d7114f858089"],
+# ["eaf8a9350ab6d3e2062f5653fc27605c9c83fa64a850686b22bbaa46e6b915e0",
+# "contextual:e7791fb8d907801f9e60e37401ca237448480a26b9162fa573e00567eb806e1f"]]
 #: src/controls.6/labelutils.js:112
 msgid "Every hour"
 msgid_plural "Every %1 hours"
-msgstr[0] "Todas as horas"
+msgstr[0] "A cada hora"
 msgstr[1] "A cada %1 horas"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c3e1262ba25d318427aec1e3ef9e531f642b39087645caceeb340ee71e3e2c78",
-# "contextual:7637630a6c7acced664af73a890e9b9bb54812c8cd4c2efae62f5b392320f7c1"],
+# "contextual:63b2ebfbe5987a7aef77b4100eaa7982758ca83b257bd69a4392d40ace443e3c"],
 # ["fd4238d853c2da07328bf3eb78146ff8c5e3bb02275cde270a5709dff239d100",
-# "contextual:ca2fbece529ceb7b94a9882d4ec2673c497f8abb366f7b4c4561faae01bd6eec"]]
+# "contextual:76db6ab9cf6ba38744d0c580ec13cccf323576f1f1a4c3e2940ff95e56ad8f31"]]
 #: src/controls.6/labelutils.js:109
 msgid "Every minute"
 msgid_plural "Every %1 minutes"
@@ -283,21 +283,21 @@ msgstr[1] "A cada %1 minutos"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["232662b65523b527814625aab7b6cde48dfc94fba67256e98b19ab0517d60654",
-# "contextual:f6732a8e6a84a19751e1601eb4a25bef67e6b0c4ae29bdf0dc8ec67e9a572246"],
-# ["400c4e2521d8384c0b65e056dbc7aae5b8eb56c78dd01661a62c9db390bd0964",
-# "contextual:16ae6db71aa5a59d0d90281c571fc51cbfb519f6aa1f21e782100e1675579381"]]
+# "contextual:a29e743e4c1741a06a4d4e3c2d937d3312ad29d5667fbae9364257e5aaf4b287"],
+# ["2b2e2eb21659c75750f1f7a8250b05d7d141271adaa28b1bd76d0b9f933e14fa",
+# "contextual:bc0d2687c3e1b4d5542ef53478602b76c0a1f393507b21b69b2f56c6326b67a1"]]
 #: src/controls.6/labelutils.js:121 src/controls.6/labelutils.js:125
 msgid "Every month on the %2"
 msgid_plural "Every %1 months on the %2"
 msgstr[0] "Todo mês no dia %2"
-msgstr[1] "A cada %1 meses no dia %2"
+msgstr[1] "A cada %1 meses, no dia %2"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bae94c6ab10de3df9d13cdd60b423d876655b19234cd315247dc741ab068ec8d",
-# "contextual:d52cc0ffae6b9bef01914ca9541a9b4a7c82897040a5af30d283e6641d049ab4"],
+# "contextual:81be227c351348264a3589062b55d9493afb00cf7b7f6d4face455c2b5e09828"],
 # ["ed03b8672ac90a428cf99b7ee76ab5b7e3d3c1c2f4ac71bd66b2c685b6c53000",
-# "contextual:32807337208eb0b8e41cc968a5843bd307cc92758622a3d35c3f818e289adf5d"]]
+# "contextual:c744316c80ef017a2b90709b38c86c6567246e43ee051ac63573cd8ff866de58"]]
 #: src/controls.6/labelutils.js:54
 msgid "Every week"
 msgid_plural "Every %1 weeks"
@@ -307,9 +307,9 @@ msgstr[1] "A cada %1 semanas"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bae94c6ab10de3df9d13cdd60b423d876655b19234cd315247dc741ab068ec8d",
-# "contextual:f935ca124680e965bb2aa8ab1b1981d685d88ae95bd86d3aeb1cb8ca24dee741"],
+# "contextual:53388aa3e5d2631795aa22c8b52d1ce6390740df45ac887d2c6f92b2306111fb"],
 # ["ed03b8672ac90a428cf99b7ee76ab5b7e3d3c1c2f4ac71bd66b2c685b6c53000",
-# "contextual:f601b65f403e5e94fd8d1919b2e9c553b9cbc4b6a0c1ef9274976a53fa0f1c71"]]
+# "contextual:f49852470177901e53ba6ece3ca3c78f83bc3b76e435a7ba8fa249af081b9e18"]]
 #: src/controls.6/labelutils.js:57
 msgid "Every week on"
 msgid_plural "Every %1 weeks on"
@@ -318,26 +318,26 @@ msgstr[1] "A cada %1 semanas"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["93cbd9b4fe52cedceec7d2c85da2dc856b92d4d2d1f544b8de48bdf4f90ae630",
-# "contextual:5490979bf2af32699d1b769017094df094f847c380d8284bfd22c0082bac5ac7"],
-# ["e11cdcd005c6bec2d9535ea8353b1b7b36a7d13c27768a466509d48f3092a0e5",
-# "contextual:2e7eb08ad8a942df1e7c4a36a9919971b69a6295d7714e4b834106e1f818a0c1"]]
+# [["0fd2f89b2c8478a0b6c8d773f1510a7082d687f91431467e859c0706b3e172c5",
+# "contextual:069ed0988285790a7bc61df8c4b882ee4a69b50013c8a2b6e1d4acb75e6a5ffe"],
+# ["73a5b6a3d67f8b751529daa2c0553916e239bbe64b79ef548afbbb156282bff7",
+# "contextual:65fb4c472f4efbf7e8134416e6daa443604e544eecfe614e8a72a5c9550bdd4c"]]
 #: src/controls.6/labelutils.js:133
 msgid "Every year on the %2 day of the year"
 msgid_plural "Every %1 years on the %2 day of the year"
-msgstr[0] "Toda ano no dia %2 do ano"
-msgstr[1] "A cada %1 anos no dia %2 do ano"
+msgstr[0] "Todo os anos no %2º dia do mês"
+msgstr[1] "A cada %1 anos, no dia %2 do ano."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["85cedc4e1d3442c501eed2f01675df941d58c0b91453c81c8e50b862e3b3f1f3",
-# "contextual:c9008668829a61b02ec48e8086d5e9890c2e0aa46e40fc7d626d6213d82be588"],
+# [["64ae404fc90299fd9b3c85fdda71a85b3b822d7b2c330177843ab57418d40dd0",
+# "contextual:64cde174a2025a020913f7e799cfcb28848720fde833149f5df7e8e280fee129"],
 # ["df28a330a6f664e37d2f7ea5d4a64fe836b06a928c551341195a09ea3e942599",
-# "contextual:d689b4a86d5f3b0a5dc4fd8a37eec9b4731badd138bb761c89868c8e31c31600"]]
+# "contextual:a1b74eb0faae70304b632070bae7bac8f5c9c4df17a55c3fbd265841aa2ffd52"]]
 #: src/controls.6/labelutils.js:90 src/controls.6/labelutils.js:129
 msgid "Every year on the %2 of %3"
 msgid_plural "Every %1 years on the %2 of %3"
-msgstr[0] "Toda ano no %2 de %3"
+msgstr[0] "Todo os anos no dia %2 do mês %3"
 msgstr[1] "A cada %1 anos, no dia %2 do mês %3"
 
 #: src/controls.6/EventPage.qml:53
@@ -347,7 +347,7 @@ msgstr "Informações"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["12fcd0c7b77c94f2e67f09cb0dd69fe89b632b2d72dfb7d6a19528d907ce7b03",
-# "contextual:a209062caa912a91944eb09e34834427233978111e498afdf68c7eb25b0ed9cf"]]
+# "contextual:0473603d92457dbf99b7bd359cd9222da9cb045283f6be227900c34249a46e87"]]
 #: src/controls.6/labelutils.js:106
 msgid "Never"
 msgstr "Nunca"
@@ -355,23 +355,23 @@ msgstr "Nunca"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["15a7aeb2dae5356b1a55f60c5a62df23c368b7045d6d4b28fc33bf4ab67141d6",
-# "contextual:4db9c23489dee7a2af94f7a29163b901dcaceb568f41694c57a5961e01b2178e"]]
+# "contextual:726a3661635371bdf541f66ebc5ae8b5ae0a326fedda07aac543c9413b2392e5"]]
 #: src/controls.6/labelutils.js:150
 msgid "Never ends"
 msgstr "Nunca termina"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ebc72ccf8a2c7043a0c1406967f8771d9597f877ca10292826ed451862690b81",
-# "contextual:70d0f2e0125274d829bf1561881f729e1d09171324674ff6661b53ee8bf0b2d3"]]
+# [["976a2ce7d633137a6c4c877999d2d00508ec3fd4277dd097958bb8da32a4ed60",
+# "contextual:469ba4106f06efa432e90a622d27d1f186be2f4c287973138d1f6ab6956bfe6a"]]
 #: src/controls.6/labelutils.js:250
 msgid "No set priority level"
-msgstr "Não há nível de prioridade definido"
+msgstr "Nenhum nível de prioridade foi definido."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["fd66aebf2ae532d2b397322b2a334ea5d1137cc41ad1a66c09a91c94920cc0ec",
-# "contextual:fd0eb027379787b61aba26dfb6fc801d3800a97963345113b32e5b337ac3f147"]]
+# "contextual:c2644249c7ec92c4452722ab7b9362b94f6ecf72abd17650a53084bbf97e8bfb"]]
 #: src/code/calendarmanager.cpp:1190
 msgid "OAuth authorization returned an invalid state."
 msgstr "Autorização OAuth retornou um estado inválido."
@@ -379,7 +379,7 @@ msgstr "Autorização OAuth retornou um estado inválido."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3905e4d0dfaffb699d3e45ecb2b1a9ecfc363acddeaa228e957ca5972d681366",
-# "contextual:c27a5a7afae0877f5ccf6adaf2dd0d6c4a6370d43c220d90d10c4b61808a629b"]]
+# "contextual:51a2e3d81f8e27eca1d1efb85003a575ce189494c7858f24e339af4e248b87f0"]]
 #: src/code/calendarmanager.cpp:1218
 msgid "OAuth token exchange failed: %1"
 msgstr "Troca de token OAuth falhou: %1"
@@ -387,24 +387,24 @@ msgstr "Troca de token OAuth falhou: %1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e4d649a3ffad5242420b48065bb95707b45244b4d56095c1ff5bd127837dac48",
-# "contextual:45c02fbba7be7de81f1eb09d2329d4d5518d784de7f43ff6023780af474ae241"]]
+# "contextual:3d606148843b78e2cbcedc095422273f45e0623b0527ed02323cfac6140dab0a"]]
 #: src/controls.6/labelutils.js:49
 msgid "On event start"
 msgstr "No início do evento"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["62465da9230da4a183277a5868268dc5e598980aac8c642eb05fd5c9c813e0b3",
-# "contextual:af3048124500dc755c587d94ca8eff16d23862e50662b702d5d797a02fb37d4e"]]
+# [["cae5681aef8414f0c9c2b1ff4d278b3b86a684ef722caae515ca7e499cf92f6d",
+# "contextual:041862425670baf88d2266bf5edad61f433c3faae5d39238fee177a4fd7b360b"]]
 #: src/code/calendarmanager.cpp:479 src/code/calendarmanager.cpp:480
 #: src/code/calendarmanager.cpp:593 src/code/collectioncomboboxmodel.cpp:11
 msgid "Personal"
-msgstr "Compartilhado"
+msgstr "Pessoal"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["62465da9230da4a183277a5868268dc5e598980aac8c642eb05fd5c9c813e0b3",
-# "contextual:51a3d25d9fbb251acfb22300c10312cf5300cca91edc804b38d2f7e1dbe2d162"]]
+# "contextual:dd7512552294342fbb93f90eb63eb122029121a129bcd0cc855e471f50f2dc0b"]]
 #: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:13
 msgid "Shared"
 msgstr "Compartilhado"
@@ -412,7 +412,7 @@ msgstr "Compartilhado"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0c2a8f330ec0262d4a598d36f45706b55e75a61fb82075d592b7bb93d4cbe0d2",
-# "contextual:0ca75de508c38c107f4b2b6ba656970e3ef8ee5cb13c0322aecea793faaeb386"]]
+# "contextual:95f9ddf6720a58d26ffeacf76cbfe3c6e1f3842bf4fd5d95dc7c678450442bab"]]
 #: src/code/calendarmanager.cpp:687
 msgid "Snooze 5 minutes"
 msgstr "Adiar por 5 minutos"
@@ -424,7 +424,7 @@ msgstr "Iniciar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8c209acc49265b48c7b1da8a4efb290179b0df672131d566f5a8e608895a9ca9",
-# "contextual:b3bbedc203f055f9605f91fd11c8bb00e8ccf88ab91699e11bdb429826185602"]]
+# "contextual:86096ee8bb68958634a066d42349e9b1dc306d5cd3cc1eebc85a952f48625e6e"]]
 #: src/code/calendarmanager.cpp:1631
 msgid "Subscription: %1"
 msgstr "Assinatura: %1"
@@ -437,23 +437,23 @@ msgstr "Tarefa"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["740349c7938b3d8f71c9e745b584743f03378b24ebe4c371358a04aaebec1c9e",
-# "contextual:799d1bdd4b1491afe01c8ddc72a07873098d21a0bf539a115ecf0791daed84b8"]]
+# "contextual:3044dd778f16e15fb423a48f09c325b2894457e2637b70d01755307099a34230"]]
 #: src/code/calendarmanager.cpp:856
 msgid "The CalDAV server did not provide editable permissions."
 msgstr "O servidor CalDAV não forneceu permissões editáveis."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2021befbba2f36a2749a4dd06bbcc91903e9a50ec29b736020c0ba66e23f5a83",
-# "contextual:5e48d3f6cc68b16d26b7443d8a9de84f7efc21a4b0b42625f73a903d48e6e67f"]]
+# [["617a3639cb89d4148afd02814a168f339dce7ed6c4802d102d45554dd5196992",
+# "contextual:ce3b46f0e856e47e29fe9c741202bbce494d861a377d85d89431dff7b60881c6"]]
 #: src/code/calendarmanager.cpp:901
 msgid "The CalDAV server rejected the permission changes."
-msgstr "O servidor CalDAV rejeitou as alterações de permissões."
+msgstr "O servidor CalDAV rejeitou as alterações nas permissões."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c4507bf2f5d5bf64b0959487c3120a6f5b53ced537ab0e78e619946b391b02df",
-# "contextual:30745cfc251e13bb6c86a80656f5f3a66cbe78c8f33096b331d7cce658a82dbe"]]
+# "contextual:3f8ed81f69147cb9d9e7dc9f98f3043c44df8245d3e4a77bcd0e3c1691b47d44"]]
 #: src/code/calendarmanager.cpp:840
 msgid "The calendar does not have a CalDAV account."
 msgstr "O calendário não possui uma conta CalDAV."
@@ -465,7 +465,7 @@ msgstr "Hora"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e87f8d91b2b2724b7a6996ee5afa56b17a38d6635e01cb6ccd838cfcae9db285",
-# "contextual:c83159f602c278296917fa600c0fc7f512a2205575c7b9360303daa8d0805baa"]]
+# "contextual:3a8f9768b017b915733a6bcc698f676d5e53dce45aa9696db116c20bb239919e"]]
 #: src/controls.6/EventPage.qml:188
 msgid "Time zone"
 msgstr "Fuso horário"
@@ -473,7 +473,7 @@ msgstr "Fuso horário"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3f56a92979fb1b964b68ebf782e9d4febf41a5497f58b67591bc428f4d9130e2",
-# "contextual:8c74f4a91a35416823b0ada2e1e8713055f1322cb170aab8fa6d34848fdac0bb"]]
+# "contextual:ca98510208b9422ad84ef156d89f957c83536c539a724221bffc08452b931e21"]]
 #: src/controls.6/labelutils.js:223
 msgctxt ""
 "No space since the %1 string, which includes the time (or not), includes "
@@ -484,7 +484,7 @@ msgstr "Hoje%1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["593c189288cbda0dfb84d98ac806dad8e76d886924fb1ef878c13706e4a91a5b",
-# "contextual:f9ce304c8f3894ef2fe4e355b962295f5e016ef9c9c98f9299f1df9bdc43836b"]]
+# "contextual:e2a09b310afdec76d9f72bbf3f9ef2a874417ddf41b1a3ade7690c15908ad2e2"]]
 #: src/controls.6/labelutils.js:222
 msgctxt ""
 "No space since the %1 string, which includes the time (or not), includes "
@@ -495,7 +495,7 @@ msgstr "Hoje%1(vencido)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["61820ad922ac6f5e2f0ec0ca3070f76847f2347b93e6e0c288ab79bfb989cf7c",
-# "contextual:0aea0a998b42d018a801029d6f36618950deb28bd5c6a05bbd3e39e03904b1db"]]
+# "contextual:591b2d0fe278425a076120905e571d6a68ed8410efef57c9c7f81b5fe9e57ea4"]]
 #: src/controls.6/labelutils.js:225
 msgctxt ""
 "No space since the %1 string, which includes the time (or not), includes "
@@ -506,7 +506,7 @@ msgstr "Amanhã%1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f08f3414e973f2a6d9ea825f8e592f5b5c97175369010c2d419abbf5e44d2e59",
-# "contextual:95b16cbc54f3781d0d59eee5daeb05372a107d7cd92d52a77b4cb7e2bb847bfa"]]
+# "contextual:b9fd643beae4e2043a76453b28048d8a9565411b3d49aa66a0fddc4308ef5799"]]
 #: src/controls.6/labelutils.js:142
 msgid "Unknown"
 msgstr "Desconhecido"
@@ -514,7 +514,7 @@ msgstr "Desconhecido"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a25fd08cc38ade0730e6c9ea1dab36c94955ca2dfaa9f4ff6e6dfd3886b2e290",
-# "contextual:5d8559e50c828cfac4d923c29076fca7c5f7615cc5ece2d2999a8d725c30cc97"]]
+# "contextual:bef544e8f1aff56920f9483266ff1832b1a1d91e94a9f202b96777fbd2fa0f36"]]
 #: src/code/calendarmanager.cpp:479 src/code/collectioncomboboxmodel.cpp:12
 msgid "Work"
 msgstr "Trabalho"
@@ -522,7 +522,7 @@ msgstr "Trabalho"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["358ce4a9932842f97cee6173f8ee0eec77791be7f46e38ad2fd1d1e1ae8fdb24",
-# "contextual:75535ae8f3871653a70b9ccb0497054a88cba9bebe13c983a146e887dbfea09e"]]
+# "contextual:818caca2e8a94f038f74fb2dcb3b817ea20a1aa2a185e2020e373caf96258af0"]]
 #: src/controls.6/labelutils.js:229
 msgctxt ""
 "No space since the %1 string, which includes the time (or not), includes "
@@ -533,7 +533,7 @@ msgstr "Ontem"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["fae9630901cd898904bb4dd39c0ec2c5043d09f77bec90ba247d5e51af5e8a86",
-# "contextual:00c991b29994560137cf28074f305d5af827b43819111d0d8f29b45d507ca226"]]
+# "contextual:f6c1ad6db790848d714fda51ca44fdea8c7117d194aca9a329b0846349b493e1"]]
 #: src/controls.6/labelutils.js:228
 msgctxt ""
 "No space since the %1 string, which includes the time (or not), includes "
