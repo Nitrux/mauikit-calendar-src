@@ -18,7 +18,8 @@ Item
     {
         interval: 1000
         repeat: true
-        running: true
+        running: control.visible
+        onRunningChanged: if (running) control.currentTime = new Date()
         onTriggered: control.currentTime = new Date()
     }
 

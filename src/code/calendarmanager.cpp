@@ -18,6 +18,13 @@
 #include <KLocalizedString>
 
 #include <QDebug>
+#include <QFutureWatcher>
+#include <QMutex>
+#include <QMutexLocker>
+#include <QThread>
+#include <QPointer>
+#include <QtConcurrent>
+#include <KCalendarCore/CustomProperties>
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
@@ -51,6 +58,32 @@
 
 #include <algorithm>
 #include <utility>
+
+struct CalendarSaveSnapshot
+{
+    KCalendarCore::Incidence::List incidences;
+    QTimeZone timeZone;
+    KCalendarCore::CustomProperties properties;
+    KCalendarCore::Person owner;
+    QString productId;
+    QString name;
+    QString path;
+    quint64 revision = 0;
+};
+
+struct CalendarSaveState
+{
+    QMutex mutex;
+    std::shared_ptr<CalendarSaveSnapshot> pending;
+    bool running = false;
+};
+
+struct CalendarSaveResult
+{
+    QByteArray hash;
+    quint64 revision = 0;
+    bool saved = false;
+};
 
 namespace {
 
@@ -464,7 +497,7 @@ CalendarManager::CalendarManager(QObject *parent)
             incidence->setCustomProperty("MauiCalendar", "CollectionId", QStringLiteral("0"));
         normalizedTimes = normalizeIncidenceTimes(incidence) || normalizedTimes;
     }
-    if (normalizedTimes) m_storage->save();
+    if (normalizedTimes) save();
 
     QFile initialCalendarFile(m_calendarFilePath);
     if (initialCalendarFile.open(QIODevice::ReadOnly))
@@ -601,7 +634,7 @@ CalendarManager::CalendarManager(QObject *parent)
         m_collections->appendRow(item);
     }
     for (const auto &subscription : m_subscriptions) ensureSubscriptionCollection(subscription);
-    connect(MauiAccounts::instance(), &MauiAccounts::caldavAccountsChanged, this, [this] {
+    connect(MauiAccounts::instance(), &MauiAccounts::caldavAccountsStorageChanged, this, [this] {
         if (m_syncingAccounts) return;
         const auto storedAccounts = MauiAccounts::instance()->caldavAccountsData();
         QVariantList accounts;
@@ -726,27 +759,82 @@ CalendarManager::~CalendarManager()
 
 void CalendarManager::reloadCalendarIfChanged()
 {
-    if (!m_calendarWatcher || m_calendarFilePath.isEmpty()) return;
+    if (!m_calendarWatcher || m_calendarFilePath.isEmpty() || m_saveInProgress)
+        return;
     if (QFile::exists(m_calendarFilePath) && !m_calendarWatcher->files().contains(m_calendarFilePath))
         m_calendarWatcher->addPath(m_calendarFilePath);
-
-    QFile file(m_calendarFilePath);
-    if (!file.open(QIODevice::ReadOnly)) return;
-    const auto fileHash = QCryptographicHash::hash(file.readAll(), QCryptographicHash::Sha256);
-    if (fileHash == m_calendarFileHash) return;
-
-    auto updatedCalendar = QSharedPointer<KCalendarCore::MemoryCalendar>::create(QTimeZone::systemTimeZone());
-    auto *updatedStorage = new KCalendarCore::FileStorage(updatedCalendar, m_calendarFilePath);
-    if (!updatedStorage->open() || !updatedStorage->load()) {
-        delete updatedStorage;
-        qWarning() << "[Agenda] Failed to reload changed calendar:" << m_calendarFilePath;
+    if (m_reloadRunning)
+    {
+        m_reloadPending = true;
         return;
     }
-    delete m_storage;
-    m_calendar = updatedCalendar;
-    m_storage = updatedStorage;
-    m_calendarFileHash = fileHash;
-    Q_EMIT calendarChanged();
+    m_reloadRunning = true;
+    m_reloadPending = false;
+    const auto path = m_calendarFilePath;
+    const auto previousHash = m_calendarFileHash;
+    const auto revision = m_saveRevision;
+    const QPointer<QThread> destinationThread(thread());
+    struct ReloadResult {
+        QByteArray hash;
+        KCalendarCore::MemoryCalendar::Ptr calendar;
+        bool failed = false;
+    };
+    auto *watcher = new QFutureWatcher<ReloadResult>(this);
+    connect(watcher, &QFutureWatcher<ReloadResult>::finished, this, [this, watcher, revision]() {
+        auto result = watcher->result();
+        watcher->deleteLater();
+        m_reloadRunning = false;
+        if (revision != m_saveRevision || m_saveInProgress)
+        {
+            if (!m_saveInProgress && std::exchange(m_reloadPending, false))
+                reloadCalendarIfChanged();
+            return;
+        }
+        if (result.calendar && result.hash != m_calendarFileHash)
+        {
+            delete m_storage;
+            m_calendar = std::move(result.calendar);
+            m_storage = new KCalendarCore::FileStorage(m_calendar, m_calendarFilePath);
+            m_calendarFileHash = result.hash;
+            Q_EMIT calendarChanged();
+        }
+        else if (result.failed)
+            qWarning() << "[Agenda] Failed to reload changed calendar:" << m_calendarFilePath;
+        if (std::exchange(m_reloadPending, false))
+            reloadCalendarIfChanged();
+    });
+    watcher->setFuture(QtConcurrent::run([path, previousHash, destinationThread]() {
+        ReloadResult result;
+        QFile file(path);
+        QCryptographicHash hash(QCryptographicHash::Sha256);
+        if (!file.open(QIODevice::ReadOnly) || !hash.addData(&file))
+            return result;
+        result.hash = hash.result();
+        if (result.hash == previousHash)
+            return result;
+        auto calendar = KCalendarCore::MemoryCalendar::Ptr(
+            new KCalendarCore::MemoryCalendar(QTimeZone::systemTimeZone()),
+            [](KCalendarCore::MemoryCalendar *calendar) {
+                if (calendar->thread() == QThread::currentThread())
+                    delete calendar;
+                else
+                    calendar->deleteLater();
+            });
+        {
+            KCalendarCore::FileStorage storage(calendar, path);
+            if (!storage.open() || !storage.load())
+            {
+                result.failed = true;
+                return result;
+            }
+        }
+        if (!destinationThread)
+            return result;
+        calendar->moveToThread(destinationThread.data());
+        if (calendar->thread() == destinationThread.data())
+            result.calendar = std::move(calendar);
+        return result;
+    }));
 }
 
 void CalendarManager::handleNotificationAction(uint notificationId, const QString &action)
@@ -918,7 +1006,6 @@ QStringList CalendarManager::eventsForDate(const QString &date) const
         return {};
     }
 
-    const_cast<CalendarManager *>(this)->reloadCalendarIfChanged();
     const auto dayStart = QDateTime(selectedDate, QTime(0, 0), QTimeZone::systemTimeZone());
     const auto dayEnd = QDateTime(selectedDate.addDays(1), QTime(0, 0), QTimeZone::systemTimeZone());
     QStringList events;
@@ -1776,21 +1863,95 @@ KCalendarCore::Incidence::List CalendarManager::childIncidences(const QString &u
 
 void CalendarManager::save()
 {
-    if (!m_storage) {
+    if (!m_storage)
+    {
         qWarning() << "[Agenda] Calendar persistence skipped: storage is unavailable";
         return;
     }
-    for (const auto &incidence : m_calendar->incidences()) normalizeIncidenceTimes(incidence);
-    const bool saved = m_storage->save();
-    if (saved) {
-        QFile file(m_calendarFilePath);
-        if (file.open(QIODevice::ReadOnly))
-            m_calendarFileHash = QCryptographicHash::hash(file.readAll(), QCryptographicHash::Sha256);
-        if (m_calendarWatcher && !m_calendarWatcher->files().contains(m_calendarFilePath))
-            m_calendarWatcher->addPath(m_calendarFilePath);
-    } else {
-        qWarning() << "Failed to save calendar";
+    auto snapshot = std::make_shared<CalendarSaveSnapshot>();
+    snapshot->timeZone = m_calendar->timeZone();
+    snapshot->properties = *m_calendar;
+    snapshot->owner = m_calendar->owner();
+    snapshot->productId = m_calendar->productId();
+    snapshot->name = m_calendar->name();
+    snapshot->path = m_calendarFilePath;
+    snapshot->revision = ++m_saveRevision;
+    for (const auto &incidence : m_calendar->incidences())
+    {
+        normalizeIncidenceTimes(incidence);
+        snapshot->incidences.append(KCalendarCore::Incidence::Ptr(incidence->clone()));
     }
+    if (!m_saveState)
+        m_saveState = std::make_shared<CalendarSaveState>();
+    m_saveInProgress = true;
+    {
+        QMutexLocker locker(&m_saveState->mutex);
+        m_saveState->pending = std::move(snapshot);
+        if (m_saveState->running)
+            return;
+        m_saveState->running = true;
+    }
+    const auto state = m_saveState;
+    auto *watcher = new QFutureWatcher<CalendarSaveResult>(this);
+    connect(watcher, &QFutureWatcher<CalendarSaveResult>::finished, this, [this, watcher]() {
+        const auto result = watcher->result();
+        watcher->deleteLater();
+        if (result.revision != m_saveRevision)
+            return;
+        m_saveInProgress = false;
+        if (result.saved)
+        {
+            m_calendarFileHash = result.hash;
+            m_calendar->setModified(false);
+        }
+        else
+        {
+            qWarning() << "Failed to save calendar";
+            if (m_calendarWatcher && QFile::exists(m_calendarFilePath)
+                && !m_calendarWatcher->files().contains(m_calendarFilePath))
+                m_calendarWatcher->addPath(m_calendarFilePath);
+            return;
+        }
+        // An atomic replacement can remove the file watch. Restore it and check
+        // for external writes that arrived while our snapshot was being saved.
+        reloadCalendarIfChanged();
+    });
+    watcher->setFuture(QtConcurrent::run([state]() {
+        CalendarSaveResult result;
+        for (;;)
+        {
+            std::shared_ptr<CalendarSaveSnapshot> snapshot;
+            {
+                QMutexLocker locker(&state->mutex);
+                snapshot = std::exchange(state->pending, {});
+                if (!snapshot)
+                {
+                    state->running = false;
+                    return result;
+                }
+            }
+            auto calendar = QSharedPointer<KCalendarCore::MemoryCalendar>::create(snapshot->timeZone);
+            static_cast<KCalendarCore::CustomProperties &>(*calendar) = snapshot->properties;
+            calendar->setOwner(snapshot->owner);
+            calendar->setProductId(snapshot->productId);
+            calendar->setName(snapshot->name);
+            for (const auto &incidence : snapshot->incidences)
+                calendar->addIncidence(incidence);
+            KCalendarCore::FileStorage storage(calendar, snapshot->path);
+            result.revision = snapshot->revision;
+            result.saved = storage.open() && storage.save();
+            result.hash.clear();
+            if (result.saved)
+            {
+                QFile file(snapshot->path);
+                QCryptographicHash hash(QCryptographicHash::Sha256);
+                if (file.open(QIODevice::ReadOnly) && hash.addData(&file))
+                    result.hash = hash.result();
+                else
+                    result.saved = false;
+            }
+        }
+    }));
 }
 
 void CalendarManager::mergeCalendar(const KCalendarCore::MemoryCalendar::Ptr &source, bool preferRemote, qint64 collectionId, bool replaceCollection)

@@ -65,6 +65,7 @@ include(ECMQtDeclareLoggingCategory)
 
 find_package(Qt${QT_MAJOR_VERSION} ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS
     Core
+    Concurrent
     Gui
     Quick
     Qml

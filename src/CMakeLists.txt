@@ -122,6 +122,7 @@ target_link_libraries(MauiKitCalendar${MAUI_MAJOR_VERSION}
     MauiKit${MAUI_MAJOR_VERSION}
     MauiKit${MAUI_MAJOR_VERSION}::Accounts
     Qt${QT_MAJOR_VERSION}::Core
+    Qt${QT_MAJOR_VERSION}::Concurrent
     Qt${QT_MAJOR_VERSION}::Gui
     Qt${QT_MAJOR_VERSION}::Quick
     Qt${QT_MAJOR_VERSION}::Qml

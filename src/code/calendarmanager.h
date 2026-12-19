@@ -7,6 +7,7 @@
 #include <QtQmlIntegration/qqmlintegration.h>
 
 #include <QAbstractItemModel>
+#include <memory>
 #include <QByteArray>
 #include <QColor>
 #include <QDateTime>
@@ -28,6 +29,8 @@
 #include "calendar_export.h"
 
 #include "incidencewrapper.h"
+
+struct CalendarSaveState;
 
 class QTimer;
 class QFileSystemWatcher;
@@ -159,6 +162,11 @@ private:
     KCalendarCore::MemoryCalendar::Ptr m_calendar;
     QString m_calendarFilePath;
     QByteArray m_calendarFileHash;
+    std::shared_ptr<CalendarSaveState> m_saveState;
+    quint64 m_saveRevision = 0;
+    bool m_saveInProgress = false;
+    bool m_reloadRunning = false;
+    bool m_reloadPending = false;
     QFileSystemWatcher *m_calendarWatcher = nullptr;
     KCalendarCore::FileStorage *m_storage = nullptr;
     QStandardItemModel *m_collections = nullptr;

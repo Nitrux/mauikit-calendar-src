@@ -6,6 +6,8 @@
 // SPDX-License-Identifier: LGPL-2.0-or-later
 
 #include "incidenceoccurrencemodel.h"
+#include <QFutureWatcher>
+#include <QtConcurrent>
 
 #include "../calendarmanager.h"
 #include "../filter.h"
@@ -106,6 +108,7 @@ void IncidenceOccurrenceModel::setResetThrottleInterval(const int resetThrottleI
 
 void IncidenceOccurrenceModel::scheduleReset()
 {
+    ++m_occurrenceRevision;
     if (!m_resetThrottlingTimer.isActive()) {
         m_resetThrottlingTimer.start(m_resetThrottleInterval);
     }
@@ -124,65 +127,132 @@ void IncidenceOccurrenceModel::resetFromSource()
     }
 
     setLoading(true);
-    beginResetModel();
-    m_incidences.clear();
-
-    KCalendarCore::OccurrenceIterator occurrenceIterator(*calendar, QDateTime(mStart, {0, 0, 0}), QDateTime(mEnd, {12, 59, 59}));
-    QSet<QString> occurrenceKeys;
-
-    while (occurrenceIterator.hasNext()) {
-        occurrenceIterator.next();
-        const auto incidence = occurrenceIterator.incidence();
-
-        if (!incidencePassesFilter(incidence)) {
-            continue;
+    if (m_occurrenceRunning)
+        return;
+    m_occurrenceRunning = true;
+    const auto revision = m_occurrenceRevision;
+    const auto startDate = mStart;
+    const auto endDate = mEnd;
+    const auto timeZone = calendar->timeZone();
+    KCalendarCore::Incidence::List snapshot;
+    QHash<quintptr, KCalendarCore::Incidence::Ptr> originals;
+    QHash<quintptr, QColor> colors;
+    QSet<quintptr> allowed;
+    for (const auto &incidence : calendar->incidences())
+    {
+        auto copy = KCalendarCore::Incidence::Ptr(incidence->clone());
+        const auto key = quintptr(copy.data());
+        originals.insert(key, incidence);
+        colors.insert(key, CalendarManager::instance()->incidenceColor(incidence));
+        if (incidencePassesFilter(incidence))
+            allowed.insert(key);
+        snapshot.append(copy);
+    }
+    auto *watcher = new QFutureWatcher<QVector<Occurrence>>(this);
+    connect(watcher, &QFutureWatcher<QVector<Occurrence>>::finished, this, [this, watcher, revision, originals]() {
+        auto occurrences = watcher->result();
+        watcher->deleteLater();
+        m_occurrenceRunning = false;
+        if (revision != m_occurrenceRevision)
+        {
+            scheduleReset();
+            return;
         }
-
-        const auto occurrenceStartEnd = incidenceOccurrenceStartEnd(occurrenceIterator.occurrenceStartDate(), incidence);
-        const auto occurrenceKey = incidence->customProperty("MauiCalendar", "CollectionId") + QLatin1Char(39) + incidence->uid() + QLatin1Char(39) + (incidence->allDay() ? occurrenceStartEnd.first.date().toString(Qt::ISODate) : QString::number(occurrenceStartEnd.first.toMSecsSinceEpoch()));
-        if (occurrenceKeys.contains(occurrenceKey)) continue;
-        occurrenceKeys.insert(occurrenceKey);
-        const Occurrence occurrence{
-            occurrenceStartEnd.first,
-            occurrenceStartEnd.second,
-            incidence,
-            CalendarManager::instance()->incidenceColor(incidence),
-            incidence->customProperty("MauiCalendar", "CollectionId").toLongLong(),
-            incidence->allDay(),
+        for (auto &occurrence : occurrences)
+            occurrence.incidence = originals.value(quintptr(occurrence.incidence.data()));
+        auto sameOccurrence = [](const Occurrence &a, const Occurrence &b) {
+            return a.incidence == b.incidence && a.start == b.start && a.end == b.end
+                && a.collectionId == b.collectionId && a.allDay == b.allDay;
         };
-        m_incidences.append(occurrence);
-    }
+        int prefix = 0;
+        while (prefix < m_incidences.size() && prefix < occurrences.size()
+               && sameOccurrence(m_incidences.at(prefix), occurrences.at(prefix)))
+            ++prefix;
+        int suffix = 0;
+        while (suffix < m_incidences.size() - prefix && suffix < occurrences.size() - prefix
+               && sameOccurrence(m_incidences.at(m_incidences.size() - suffix - 1), occurrences.at(occurrences.size() - suffix - 1)))
+            ++suffix;
+        const int removed = m_incidences.size() - prefix - suffix;
+        if (removed > 0)
+        {
+            beginRemoveRows({}, prefix, prefix + removed - 1);
+            m_incidences.remove(prefix, removed);
+            endRemoveRows();
+        }
+        const int added = occurrences.size() - prefix - suffix;
+        if (added > 0)
+        {
+            beginInsertRows({}, prefix, prefix + added - 1);
+            for (int i = 0; i < added; ++i)
+                m_incidences.insert(prefix + i, occurrences.at(prefix + i));
+            endInsertRows();
+        }
+        m_incidences = std::move(occurrences);
+        if (!m_incidences.isEmpty())
+            Q_EMIT dataChanged(index(0, 0), index(m_incidences.size() - 1, 0));
+        setLoading(false);
+    });
+    watcher->setFuture(QtConcurrent::run([snapshot, timeZone, allowed, colors, startDate, endDate]() {
+        auto calendar = QSharedPointer<KCalendarCore::MemoryCalendar>::create(timeZone);
+        for (const auto &incidence : snapshot)
+            calendar->addIncidence(incidence);
+        QVector<Occurrence> occurrences;
+        KCalendarCore::OccurrenceIterator occurrenceIterator(*calendar, QDateTime(startDate, {0, 0, 0}), QDateTime(endDate, {12, 59, 59}));
+        QSet<QString> occurrenceKeys;
 
-    for (const auto &incidence : calendar->incidences()) {
-        const auto event = incidence.dynamicCast<KCalendarCore::Event>();
-        if (!event || event->recurs() || event->hasRecurrenceId() || !incidencePassesFilter(incidence)) {
-            continue;
-        }
-        const auto [start, end] = incidenceOccurrenceStartEnd(event->dtStart(), incidence);
-        const auto rangeStart = QDateTime(mStart, QTime(0, 0), QTimeZone::systemTimeZone());
-        const auto rangeEnd = QDateTime(mEnd, QTime(0, 0), QTimeZone::systemTimeZone());
-        if (!start.isValid() || !end.isValid() || start.toTimeZone(QTimeZone::systemTimeZone()) >= rangeEnd
-            || end.toTimeZone(QTimeZone::systemTimeZone()) <= rangeStart) {
-            continue;
-        }
-        const auto occurrenceKey = event->customProperty("MauiCalendar", "CollectionId") + QLatin1Char(39) + event->uid() + QLatin1Char(39)
-            + (event->allDay() ? start.date().toString(Qt::ISODate) : QString::number(start.toMSecsSinceEpoch()));
-        if (occurrenceKeys.contains(occurrenceKey)) {
-            continue;
-        }
-        occurrenceKeys.insert(occurrenceKey);
-        m_incidences.append(Occurrence{
-            start,
-            end,
-            incidence,
-            CalendarManager::instance()->incidenceColor(incidence),
-            incidence->customProperty("MauiCalendar", "CollectionId").toLongLong(),
-            event->allDay(),
-        });
-    }
+        while (occurrenceIterator.hasNext()) {
+            occurrenceIterator.next();
+            const auto incidence = occurrenceIterator.incidence();
 
-    endResetModel();
-    setLoading(false);
+            if (!allowed.contains(quintptr(incidence.data()))) {
+                continue;
+            }
+
+            const auto occurrenceStartEnd = incidenceOccurrenceStartEnd(occurrenceIterator.occurrenceStartDate(), incidence);
+            const auto occurrenceKey = incidence->customProperty("MauiCalendar", "CollectionId") + QLatin1Char(39) + incidence->uid() + QLatin1Char(39) + (incidence->allDay() ? occurrenceStartEnd.first.date().toString(Qt::ISODate) : QString::number(occurrenceStartEnd.first.toMSecsSinceEpoch()));
+            if (occurrenceKeys.contains(occurrenceKey)) continue;
+            occurrenceKeys.insert(occurrenceKey);
+            const Occurrence occurrence{
+                occurrenceStartEnd.first,
+                occurrenceStartEnd.second,
+                incidence,
+                colors.value(quintptr(incidence.data())),
+                incidence->customProperty("MauiCalendar", "CollectionId").toLongLong(),
+                incidence->allDay(),
+            };
+            occurrences.append(occurrence);
+        }
+
+        for (const auto &incidence : calendar->incidences()) {
+            const auto event = incidence.dynamicCast<KCalendarCore::Event>();
+            if (!event || event->recurs() || event->hasRecurrenceId() || !allowed.contains(quintptr(incidence.data()))) {
+                continue;
+            }
+            const auto [start, end] = incidenceOccurrenceStartEnd(event->dtStart(), incidence);
+            const auto rangeStart = QDateTime(startDate, QTime(0, 0), QTimeZone::systemTimeZone());
+            const auto rangeEnd = QDateTime(endDate, QTime(0, 0), QTimeZone::systemTimeZone());
+            if (!start.isValid() || !end.isValid() || start.toTimeZone(QTimeZone::systemTimeZone()) >= rangeEnd
+                || end.toTimeZone(QTimeZone::systemTimeZone()) <= rangeStart) {
+                continue;
+            }
+            const auto occurrenceKey = event->customProperty("MauiCalendar", "CollectionId") + QLatin1Char(39) + event->uid() + QLatin1Char(39)
+                + (event->allDay() ? start.date().toString(Qt::ISODate) : QString::number(start.toMSecsSinceEpoch()));
+            if (occurrenceKeys.contains(occurrenceKey)) {
+                continue;
+            }
+            occurrenceKeys.insert(occurrenceKey);
+            occurrences.append(Occurrence{
+                start,
+                end,
+                incidence,
+                colors.value(quintptr(incidence.data())),
+                incidence->customProperty("MauiCalendar", "CollectionId").toLongLong(),
+                event->allDay(),
+            });
+        }
+
+        return occurrences;
+    }));
 }
 
 int IncidenceOccurrenceModel::rowCount(const QModelIndex &parent) const

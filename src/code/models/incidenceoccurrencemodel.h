@@ -123,6 +123,8 @@ private:
     int m_resetThrottleInterval = 100;
 
     bool m_loading = false;
+    bool m_occurrenceRunning = false;
+    quint64 m_occurrenceRevision = 0;
     QVector<Occurrence> m_incidences;
     Filter *mFilter = nullptr;
     KFormat m_format;
