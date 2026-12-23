@@ -1010,7 +1010,7 @@ QStringList CalendarManager::eventsForDate(const QString &date) const
     const auto dayEnd = QDateTime(selectedDate.addDays(1), QTime(0, 0), QTimeZone::systemTimeZone());
     QStringList events;
     QSet<QString> seen;
-    const auto appendEvent = [&events, &seen, selectedDate](const KCalendarCore::Incidence::Ptr &incidence, const QDateTime &start, const QDateTime &end) {
+    const auto appendEvent = [this, &events, &seen, selectedDate](const KCalendarCore::Incidence::Ptr &incidence, const QDateTime &start, const QDateTime &end) {
         const auto key = incidence->customProperty("MauiCalendar", "CollectionId") + QLatin1Char(39) + incidence->uid() + QLatin1Char(39) + (incidence->allDay() ? start.date().toString(Qt::ISODate) : QString::number(start.toMSecsSinceEpoch()));
         if (seen.contains(key)) return;
         seen.insert(key);
@@ -1019,6 +1019,7 @@ QStringList CalendarManager::eventsForDate(const QString &date) const
         eventData.insert(QStringLiteral("start"), start.toString(Qt::ISODate));
         eventData.insert(QStringLiteral("end"), end.toString(Qt::ISODate));
         eventData.insert(QStringLiteral("title"), incidence->summary());
+        eventData.insert(QStringLiteral("color"), incidenceColor(incidence).name(QColor::HexArgb));
         eventData.insert(QStringLiteral("location"), incidence->location());
         eventData.insert(QStringLiteral("description"), incidence->description());
         eventData.insert(QStringLiteral("allDay"), incidence->allDay());
