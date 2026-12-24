@@ -459,7 +459,26 @@ bool IncidenceWrapper::allDay() const
 
 void IncidenceWrapper::setAllDay(bool allDay)
 {
+    const bool eventChanged = incidenceType() == TypeEvent && this->allDay() != allDay;
+    if (eventChanged && allDay) {
+        // Capture both displayed dates before all-day mode bypasses time zone conversion.
+        const auto start = incidenceStart();
+        const auto end = incidenceEnd();
+        auto event = m_incidence.staticCast<KCalendarCore::Event>();
+        if (start.isValid()) event->setDtStart(start.date().startOfDay(start.timeZone()));
+        if (end.isValid()) event->setDtEnd(end.date().startOfDay(end.timeZone()));
+    }
     m_incidence->setAllDay(allDay);
+    if (eventChanged) {
+        Q_EMIT incidenceStartChanged();
+        Q_EMIT incidenceStartDateDisplayChanged();
+        Q_EMIT incidenceStartTimeDisplayChanged();
+        Q_EMIT incidenceEndChanged();
+        Q_EMIT incidenceEndDateDisplayChanged();
+        Q_EMIT incidenceEndTimeDisplayChanged();
+        Q_EMIT durationChanged();
+        Q_EMIT durationDisplayStringChanged();
+    }
     Q_EMIT allDayChanged();
 }
 

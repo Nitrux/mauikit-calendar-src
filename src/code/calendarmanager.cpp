@@ -1010,7 +1010,14 @@ QStringList CalendarManager::eventsForDate(const QString &date) const
     const auto dayEnd = QDateTime(selectedDate.addDays(1), QTime(0, 0), QTimeZone::systemTimeZone());
     QStringList events;
     QSet<QString> seen;
-    const auto appendEvent = [this, &events, &seen, selectedDate](const KCalendarCore::Incidence::Ptr &incidence, const QDateTime &start, const QDateTime &end) {
+    const auto appendEvent = [this, &events, &seen, selectedDate, &dayStart, &dayEnd](const KCalendarCore::Incidence::Ptr &incidence, const QDateTime &start, const QDateTime &end) {
+        if (!end.isValid()) return;
+        if (incidence->allDay() && incidence->type() == KCalendarCore::Incidence::TypeEvent) {
+            if (start.date() > selectedDate || end.date() < selectedDate) return;
+        } else if (start.toTimeZone(QTimeZone::systemTimeZone()) >= dayEnd
+                   || end.toTimeZone(QTimeZone::systemTimeZone()) <= dayStart) {
+            return;
+        }
         const auto key = incidence->customProperty("MauiCalendar", "CollectionId") + QLatin1Char(39) + incidence->uid() + QLatin1Char(39) + (incidence->allDay() ? start.date().toString(Qt::ISODate) : QString::number(start.toMSecsSinceEpoch()));
         if (seen.contains(key)) return;
         seen.insert(key);
@@ -1032,8 +1039,6 @@ QStringList CalendarManager::eventsForDate(const QString &date) const
         if (!incidence) continue;
         const auto start = iterator.occurrenceStartDate();
         const auto end = incidence->endDateForStart(start);
-        if (!end.isValid() || start.toTimeZone(QTimeZone::systemTimeZone()) >= dayEnd
-            || end.toTimeZone(QTimeZone::systemTimeZone()) <= dayStart) continue;
         appendEvent(incidence, start, end);
     }
     for (const auto &incidence : m_calendar->incidences()) {
@@ -1041,8 +1046,7 @@ QStringList CalendarManager::eventsForDate(const QString &date) const
         if (!event || event->recurs() || event->hasRecurrenceId()) continue;
         const auto start = event->dtStart();
         const auto end = event->endDateForStart(start);
-        if (!start.isValid() || !end.isValid() || start.toTimeZone(QTimeZone::systemTimeZone()) >= dayEnd
-            || end.toTimeZone(QTimeZone::systemTimeZone()) <= dayStart) continue;
+        if (!start.isValid()) continue;
         appendEvent(incidence, start, end);
     }
     return events;
